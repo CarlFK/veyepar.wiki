@@ -1,6 +1,6 @@
 Episode = Event = One talk/tutorial/keynote/file/upload.
 
-Episode can have many Authors.
+Episode can have many Authors.  probably fine to have a long string and just list them "Larry, Culley, Moe"  - unless we are going to track Author bios or something, then we need a child table with a reference to the Author info.
 
 Episode can have chapters – is that part of the cut list?
 
