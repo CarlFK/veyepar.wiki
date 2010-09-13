@@ -1,0 +1,11 @@
+
+
+    * create cutlist/chapter marks
+    * decrackle
+    * convert to mp4
+    * convert to mp3
+
+    * upload
+    * tweet
+    * post (store media url in main site’s db)
+
