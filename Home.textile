@@ -9,3 +9,5 @@ Episode can be canceled.  This should be tracked to help answer "Where is the fo
 One Episode can be encoded to many formats (low/high/mp3...) - each one needs to be uploaded, maybe announced.
 
 Titles need a audio track.  or the mp3 version should skip the title time.  Maybe replace the first X seconds of video with the title slide and hope that the audio is "this is FOO talk by Mr BILL."  sponsored by?  "Brought to you by a donation from Google"
+
+[[processes]]
