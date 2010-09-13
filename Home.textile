@@ -1,1 +1,7 @@
-Welcome to the veyepar wiki!
+Episode = Event = One talk/tutorial/keynote/file/upload.
+
+Episode can have many Authors.
+
+Episode can have chapters – is that part of the cut list?
+
+Episode can be canceled.  This should be tracked to help answer "Where is the footage for this?" 
