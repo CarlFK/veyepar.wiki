@@ -2,6 +2,11 @@ Things a venue should have to host a meeting.
 
 We require a bit more so that good recordings can be made. Everything but the power can be supplied,  but the more that has to be brought in the less appealing it is.
 
+Organizers
+* data feed
+* slide art
+
+Facilities
 * Podium - Something for the presenter to stand behind and put a laptop on.
 * VGA Monitor on a small table near the podium - this will be what is being displayed by the projector.  It is nice if you have it, but not at all a requirement.
 * Power to podium so the laptop doesn't have to run on batteries.
