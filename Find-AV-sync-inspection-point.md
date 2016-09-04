@@ -15,14 +15,14 @@ Hit pause, share, [x]Start_at:, copy url: https://youtu.be/F98ihM7voAg?t=2m29s
 Talk tab - [x]Show More (first one, above the save button)
  paste youtube url into top line of comment.
  next line:  One of these:
-OK 
-AV Sync
+ok 
+av Sync
 
 If you can't find a place where you can see lips moving, well, it doesn't really matter if there is AV sync problems, no one will care.  Some of the video's didn't even have a working camera, so also no problem.  
 
 For these, top line of comment:
-No Head
-No Cam
+no head
+no cam
 
 If it is AV Synd, set the State to "post", 
 If it is OK or can't tell, set the State to "Review 1", 
