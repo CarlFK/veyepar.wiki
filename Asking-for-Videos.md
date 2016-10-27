@@ -6,11 +6,10 @@ Great, because Carl likes making great videos and if you are reading this there 
 
 ### Stuff you need to do ###
 
-* Have the presenter email me the title and description of the video. This tells me they are OK being videoed, the title, name, and contact info. If for some reason you can't make that happen, then you email that to to me before the talk starts. Sooner is better, so don't be a jerk and put it of till the last minute if you can send it sooner.  
-
+* Have the presenter email me the title and description of the video. This tells me they are OK being videoed, the title, name, and contact info. If for some reason you can't make that happen, then you email that to to me before the talk starts. Sooner is better, so don't be a jerk and put it of till the last minute if you can send it sooner.
 * Tell me what time you think they will start talking, and for how long. I don't care if you are wrong, but I do need a time and duration to put in my database, and you should have some clue. It helps work out the order people are talking in, who is first, next, etc. This can also be wrong, but it is better to get it right.
 
-* Give me a trade idea or money.
+## Trade examples ##
 
 I just started this trade thing, I'll list examples here to give you an idea of what I am talking about:
 
@@ -26,3 +25,15 @@ I just started this trade thing, I'll list examples here to give you an idea of 
   7. Ramblings of a Nervous Person (Peter) http://youtu.be/jDM4cAN5DPw
 
 Where are the videos that have been made? It depends. Talk to me about it.
+
+## Recap ##
+
+To recap, I want:
+
+* Title
+* Description
+* Name presenter uses for talks
+* Date of talk
+* Time of talk (can be estimate)
+* Duration of talk (can be estimate)
+* Give me a trade idea or money or ask for a favor.
