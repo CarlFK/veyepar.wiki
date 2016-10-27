@@ -2,7 +2,9 @@ This page is for hackerspace and usergroups kinds of things!
 
 ## Hey, I want a video of this thing!
 
-Great, because Carl likes making great videos and if you are reading this there probably some great thing you like doing and I will trade:  I do something I like for you, you do something you like for me.  Or you can pay me professional rates, I like money too. 
+Great, because Carl likes making great videos and there is probably something you like doing.  
+I will trade:  I do something for you, you do something for me.  We both do stuff we like.  Win win.  
+Or you can pay me professional rates, I like money too.   
 
 ## TL;DR
 
@@ -13,8 +15,8 @@ Great, because Carl likes making great videos and if you are reading this there 
 
 * Someone to provide
   * Date of talk
-  * Time of talk (can be estimate)
-  * Duration of talk (can be estimate)
+  * Time of talk (estimate)
+  * Duration of talk (estimate)
   * A trade idea, or money, or ask for a favor. **\[ ED. Note: or some kickass graphic novel that @codersquid has not read\]**
 
 ## Stuff you need to do ##
