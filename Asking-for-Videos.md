@@ -30,10 +30,12 @@ Where are the videos that have been made? It depends. Talk to me about it.
 
 To recap, I want:
 
-* Title
-* Description
-* Name presenter uses for talks
-* Date of talk
-* Time of talk (can be estimate)
-* Duration of talk (can be estimate)
-* Give me a trade idea or money or ask for a favor.
+* Presenter to email me
+** Title
+** Description
+** Name presenter uses for talks
+* Someone to provide
+** Date of talk
+** Time of talk (can be estimate)
+** Duration of talk (can be estimate)
+** A trade idea, or money, or ask for a favor.
