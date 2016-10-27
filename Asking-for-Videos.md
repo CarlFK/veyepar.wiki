@@ -15,7 +15,7 @@ Great, because Carl likes making great videos and if you are reading this there 
   * Date of talk
   * Time of talk (can be estimate)
   * Duration of talk (can be estimate)
-  * A trade idea, or money, or ask for a favor.
+  * A trade idea, or money, or ask for a favor. **\[ ED. Note: or some kickass graphic novel that @codersquid has not read\]**
 
 ## Stuff you need to do ##
 
