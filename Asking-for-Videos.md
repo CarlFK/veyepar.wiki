@@ -1,9 +1,16 @@
+This page is for hackerspace and usergroups kinds of things!
 
 ## Hey, I want a video of this thing!
 
-This page is for hackerspace and usergroups.
-
 Great, because Carl likes making great videos and if you are reading this there probably some great thing you like doing and I will trade:  I do something I like for you, you do something you like for me.  Or you can pay me professional rates, I like money too. 
+
+### Stuff you need to do ###
+
+* Have the presenter email me the title and description of the video. This tells me they are OK being videoed, the title, name, and contact info. If for some reason you can't make that happen, then you email that to to me before the talk starts. Sooner is better, so don't be a jerk and put it of till the last minute if you can send it sooner.  
+
+* Tell me what time you think they will start talking, and for how long. I don't care if you are wrong, but I do need a time and duration to put in my database, and you should have some clue. It helps work out the order people are talking in, who is first, next, etc. This can also be wrong, but it is better to get it right.
+
+* Give me a trade idea or money.
 
 I just started this trade thing, I'll list examples here to give you an idea of what I am talking about:
 
@@ -14,10 +21,8 @@ I just started this trade thing, I'll list examples here to give you an idea of 
   2. Demonstration of loom bands and crochet (Lyn) http://youtu.be/jGimttMwc44
   3. Basics of 3D scanning (Andrew) http://youtu.be/hO2JjDV5_Y0
   4. I Want to Melt Glass (Shelly) http://youtu.be/j8Bq1wEXrq8
-  5. Banana and Get me off Your Banana List (Ron) http://youtu.be/eC9rmsI7dnw  
+  5. Banana and Get me off Your Banana List (Ron) http://youtu.be/eC9rmsI7dnw  *Editor's choice!*
   6. Videos I found on Everett's Computer (Justin) http://youtu.be/wkJc59bA388
   7. Ramblings of a Nervous Person (Peter) http://youtu.be/jDM4cAN5DPw
- 	
-Editors choice: Banana and Get me off Your Banana List by Ron
 
 Where are the videos that have been made? It depends. Talk to me about it.
