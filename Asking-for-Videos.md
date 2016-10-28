@@ -50,4 +50,4 @@ Things nobody likes:
 
 Being asked at the last minute to scramble for something you knew about for days or weeks. Scrambling is fine and I will pull off some amazing last minute stuff, but there better be a good reason other than "I was lazy and didn't get around to asking till just now."
 
-Unbalanced expectations. Don't be annoyed if things don't go smooth unless you are paying for things to go smooth. I take pride in my work and all, and will do my best to deliver top notch professional grade service, but hitting a home run every single time when there is no budget for safety nets is hard. 
+Unbalanced expectations. Don't be annoyed if things don't go smoothly unless you are paying for things to go smoothly. I take pride in my work and all, and will do my best to deliver top notch professional grade service, but hitting a home run every single time when there is no budget for safety nets is hard. 
