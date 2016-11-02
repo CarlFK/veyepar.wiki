@@ -29,7 +29,12 @@ Tell me what time you think they will start talking, and for how long. I don't c
 
 I just started this trade thing, I'll list examples here to give you an idea of what I am talking about:
 
-* I made [Shopbot Auth Part 1 - CNC Routing Basics by MattMeshulam](http://youtu.be/xWCZfYHOYWw) in exchange for Andrew Sowa agreeing to kcad up a TOFE<->VHDCI adapter.  
+* I made [Shopbot Auth Part 1 - CNC Routing Basics by MattMeshulam](http://youtu.be/xWCZfYHOYWw) in exchange for Andrew Sowa agreeing to kcad up a TOFE<->VHDCI adapter. 
+
+  http://youtu.be/mz0_GksTmOY - Fusion 360 Meetup - CAM Workshop
+  http://youtu.be/vtiP-2r03vI - Fusion 360 Meetup - CAM Workshop  part 2
+    Ryan Pierce said he would cut some stuff for me, but I decided I didn't need stuff cut.
+
 
 * I recorded the April 2016 300 Seconds of Fame at pumpingstationone.org in exchange for being able to test out new video production 
   1. The State of the Hackerspace (Justin) http://youtu.be/hxI4inw0uEc
