@@ -1,4 +1,4 @@
-Reviewer is someone to watch the video from start to finish and decide if it is good enough or needs fixing.
+Reviewer is someone who gets the privilege to watch the video from start to finish and decide if it is good enough or needs fixing.  We just ask that they really watch it all and not get bored and stop watching.
 
 If it is good enough, then it will be released to the public.
 
