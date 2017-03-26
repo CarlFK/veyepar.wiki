@@ -17,7 +17,7 @@ Tell me what time you think they will start talking, and for how long. I don't c
 ** Title
 ** Description
 ** Name presenter uses for talks
-** email of someone to review the results (not you and not the presenter, ideally someone who is not at the event.)
+** [[Reviewer]] - email of someone to review the results. (Not you and not the presenter, ideally someone who is not at the event.)
 
 * Someone to provide
 ** Date of talk
