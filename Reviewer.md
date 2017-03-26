@@ -4,9 +4,9 @@ If it is good enough, then it will be released to the public.
 
 If it needs fixing, it will be fixed and a new version posted.  This may take only a few hours for simple problems or days for something complicated. 
 
-Anyone can do this.  Just know that the wold is waiting on them to do it.
+Anyone can do this.  Just know that the world is waiting on them to do it.
 
-Thinks that need fixing:
+Things that need fixing:
 - The title is wrong. (Spelled wrong, title of a different talk, text is chopped off because it is oo long and doesn't fit. etc.)
 - There is 10 min of break in the middle.  Or the end.  Or the beginning. 
 - No sound.  Sometimes the connection from the PA system to the recoding system goes out. 
