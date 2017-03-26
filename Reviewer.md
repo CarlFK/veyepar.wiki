@@ -14,4 +14,6 @@ Things that need fixing:
 - Someone says "oh, please don't include that in the video?"
 - Someone gives out someone's phone number.
 
-Anyone can do this. It should be someone who wants to watch it anyway.
+These are examples, not an exhaustive list.  If you see something that you think should be fixed, then we will hold off releasing it and look into it.  We may decide it is ok, or as good as it will get and release it anyway, but this is how we catch the problems that can be fixed.
+
+Anyone can review a video.  Ideally the volunteer would already be interested in the topic of the video, and be able to review it promptly so as not to unduly delay others looking forward to the video.
