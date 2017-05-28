@@ -1,4 +1,4 @@
-This page is for hackerspace and usergroups kinds of things!
+This page is for hackerspace and usergroup kinds of things!
 
 == Hey, I want a video of this thing! ==
 
@@ -46,7 +46,6 @@ I just started this trade thing, I'll list examples here to give you an idea of 
 * http://youtu.be/vtiP-2r03vI - Fusion 360 Meetup - CAM Workshop  part 2
 ** Ryan Pierce said he would cut some stuff for me, but I decided I didn't need stuff cut.
 
-
 I recorded the April 2016 300 Seconds of Fame at pumpingstationone.org in exchange for being able to test out new video production
 # The State of the Hackerspace (Justin) http://youtu.be/hxI4inw0uEc
 # Demonstration of loom bands and crochet (Lyn) http://youtu.be/jGimttMwc44
@@ -55,8 +54,6 @@ I recorded the April 2016 300 Seconds of Fame at pumpingstationone.org in exchan
 # Banana and Get me off Your Banana List (Ron) http://youtu.be/eC9rmsI7dnw  '''Editor's choice!'''
 # Videos I found on Everett's Computer (Justin) http://youtu.be/wkJc59bA388
 # Ramblings of a Nervous Person (Peter) http://youtu.be/jDM4cAN5DPw
-
-Where are the videos that have been made? 
 
 == Be Excellent to Each Other ==
 
@@ -72,7 +69,7 @@ Unbalanced expectations. Don't be annoyed if things don't go smoothly unless you
 
 Scattered about the internet :(
 
-Some times the event hosts will create a page here and add a link.  
+Some times the event hosts will create a page and add a link.  
 
 We had an index at vidoes.pumpingstationone.org but the VM got deleted and no has reconstructed it.  It is a bit of work.  Welcome to PS1.
 
@@ -85,10 +82,17 @@ We had an index at vidoes.pumpingstationone.org but the VM got deleted and no ha
 ** What is the title of the video?
 ** and 20 other things that vary depending on things. 
 * Hours before the event
-** Help arrange a parking spot
+** Help arrange (find) a parking spot/garage/whatever
 ** Help get the equipment into the venue: Often simply watching over boxes of stuff left on a curb while I park my Jeep, holding doors open, and knowing how to get from the curb to the room.
 * During the event
 ** Help with the microphone: Make sure people use it, adjust the level... aka audio tech, but don't worry if you have never done anything like it before, most of it is obvious.
+
+== Event Organizers ==
+
+I encourage you to include the following in your announcements:
+If someone is interested in having the talks at this event recorded, 
+read this and contact Carl.  You don't need to attend. 
+I would rather it be someone who is not organizing or speaking. 
 
 
 
