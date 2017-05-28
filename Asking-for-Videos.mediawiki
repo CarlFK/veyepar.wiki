@@ -90,8 +90,11 @@ We had an index at vidoes.pumpingstationone.org but the VM got deleted and no ha
 == Event Organizers ==
 
 I encourage you to include the following in your announcements:
+"""
 If someone is interested in having the talks at this event recorded, 
-read this and contact Carl.  You don't need to attend. 
+read this https://github.com/CarlFK/veyepar/wiki/Asking-for-Videos/ and contact Carl.  
+You don't need to attend to help make this happen.
+"""
 I would rather it be someone who is not organizing or speaking. 
 
 
