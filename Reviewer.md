@@ -1,4 +1,6 @@
-Reviewer is someone who gets the privilege to watch the video from start to finish and decide if it is good enough or needs fixing.  We just ask that they really watch it all and not get bored and stop watching.  You the presenter will get the same emails and options, so don't try to use yourself.  We want a 2nd set of eyes, redundancy, all that.
+Reviewer is someone who gets the privilege to watch the video from start to finish and decide if it is good enough or needs fixing.  We just ask that they really watch it all and not get bored and stop watching.  
+
+You the presenter will get the same emails and options, so don't try to use yourself.  We want a 2nd set of eyes, redundancy, all that.  A great candidate is someone who was encouraging you to give the talk.
 
 If it is good enough, then it will be released to the public.
 
