@@ -40,6 +40,8 @@ If your company needs some ROI numbers, many of my videos get over 10,000 views,
 
 I just started this trade thing, I'll list examples here to give you an idea of what I am talking about:
 
+* Fix up the captions of talks with poor audio.  Watch/listen to the video, read the captions, pause and update when you see a problem.
+
 * I made [http://youtu.be/xWCZfYHOYWw Shopbot Auth Part 1 - CNC Routing Basics by MattMeshulam] in exchange for Andrew Sowa agreeing to kcad up a TOFE<->VHDCI adapter. 
 
 * http://youtu.be/mz0_GksTmOY - Fusion 360 Meetup - CAM Workshop
