@@ -18,4 +18,6 @@ Things that need fixing:
 
 These are examples, not an exhaustive list.  If you see something that you think should be fixed, then we will hold off releasing it and look into it.  We may decide it is ok, or as good as it will get and release it anyway, but this is how we catch the problems that can be fixed.
 
-Anyone can review a video.  Ideally the volunteer would already be interested in the topic of the video, and be able to review it promptly so as not to unduly delay others looking forward to the video.
+Anyone can review a video.  Ideally the volunteer would already be interested in the topic of the video, and be able to review it promptly so as not to unduly delay others looking forward to the video.  
+
+Note: This does not block or slow down videos being released by the producers.  It helps them out by paralleling and increasing the attention each video gets as it travels though the pipeline.   Videos get released quicker and problems get addressed sooner.   It also does not interfere with a presenter's request to hold off or never release a video.
