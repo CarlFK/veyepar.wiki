@@ -2,9 +2,9 @@ Reviewer is someone who gets the dubious privilege to watch the video from start
 
 I suggest tweeting "Who wants to review my talk video before it is released to the public?" and give it to the first person that replies. 
 
-You the presenter will get the same emails and options, so don't sign up yourself.  We want a 2nd set of eyes, redundancy, all that.  A great candidate is someone who was encouraging you to give the talk.  
+The video processing system will give you the presenter the same emails and options, so don't sign up yourself.  We want a 2nd set of eyes, redundancy, all that.  A great candidate is someone who was encouraging you to give the talk.  
 
-If it is good enough, then it will be released to the public.
+If someone decides it is good and clicks Approve, it will then be released to the public.
 
 If it needs fixing, it will be fixed and a new version posted.  This may take only a few hours for simple problems or days for something complicated. 
 
@@ -12,7 +12,7 @@ If you need some level of control over the process of your video being released 
 
 Anyone can do this.  
 
-Things that need fixing:
+Things that might need fixing:
 - The title is wrong. (Spelled wrong, title of a different talk, text is chopped off because it is too long and doesn't fit. etc.)
 - There is 10 min of break in the middle.  Or the end.  Or the beginning. 
 - No sound.  Sometimes the connection from the PA system to the recording system goes out. 
