@@ -1,12 +1,14 @@
-Reviewer is someone who gets the privilege to watch the video from start to finish and decide if it is good enough or needs fixing.  We just ask that they really watch it all and not get bored and stop watching.  
+Reviewer is someone who gets the dubious privilege to watch the video from start to finish and decide if it is good enough or needs fixing.  We just ask that they really watch it all and not get bored and stop watching.  
 
 I suggest tweeting "Who wants to review my talk video before it is released to the public?" and give it to the first person that replies. 
 
-You the presenter will get the same emails and options, so don't try to use yourself.  We want a 2nd set of eyes, redundancy, all that.  A great candidate is someone who was encouraging you to give the talk.
+You the presenter will get the same emails and options, so don't sign up yourself.  We want a 2nd set of eyes, redundancy, all that.  A great candidate is someone who was encouraging you to give the talk.  
 
 If it is good enough, then it will be released to the public.
 
 If it needs fixing, it will be fixed and a new version posted.  This may take only a few hours for simple problems or days for something complicated. 
+
+If you need some level of control over the process of your video being released to the public, then you should ask not to have it released until you personally approve it.  We can accommodate this, and something of this nature does deserve a 2nd person to help out.  In the past this person has been from the company legal department. 
 
 Anyone can do this.  
 
@@ -25,3 +27,5 @@ Anyone can review a video.  Ideally the volunteer would already be interested in
 Note: This does not block or slow down videos being released by the producers.  It helps them out by paralleling and increasing the attention each video gets as it travels though the pipeline.   Videos get released quicker and problems get addressed sooner.   It also does not interfere with a presenter's request to hold off or never release a video.
 
 Don't worry about a burden of responsibility. If this bit falls apart, it doesn't break anything and your video will get processed eventually, which has been working pretty good for years.  I am just trying to make it a little better.
+
+More fluff:  I want to emphasize that each reviewer should only be responsible for one talk.   If you get asked to review more than one, congratulations you offered a promotion to manager.  Either decline all but one, or decline all of them and help find people to back fill. 
