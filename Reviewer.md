@@ -1,6 +1,6 @@
 Reviewer is someone who gets the dubious privilege to watch the video from start to finish and decide if it is good enough or needs fixing.  We just ask that they really watch it all and not get bored and stop watching.  
 
-I suggest tweeting "Who wants to review my talk video before it is released to the public?" and give it to the first person that replies. 
+Presenters should post: "Who wants to review my talk video before it is released to the public?" and give it to the first person that replies. 
 
 The video processing system will give you the presenter the same emails and options, so don't sign up yourself.  We want a 2nd set of eyes, redundancy, all that.  A great candidate is someone who was encouraging you to give the talk.  
 
@@ -19,6 +19,7 @@ Things that might need fixing:
 - Bad sound.  Sometimes the connection from the PA system to the recording system goes bad. 
 - Someone says "oh, please don't include that in the video?"
 - Someone gives out someone's phone number.
+- the video looks like this:  ![bad encode screenshot](https://raw.githubusercontent.com/CarlFK/veyepar/master/docs/bad-encode.png)
 
 These are examples, not an exhaustive list.  If you see something that you think should be fixed, then we will hold off releasing it and look into it.  We may decide it is ok, or as good as it will get and release it anyway, but this is how we catch the problems that can be fixed.
 
