@@ -1,14 +1,8 @@
-Reviewer is someone who gets the dubious privilege to watch the video from start to finish and decide if it is good enough or needs fixing.  We just ask that they really watch it all and not get bored and stop watching.  
-
-Presenters should post: "Who wants to review my talk video before it is released to the public?" and give it to the first person that replies. 
-
-The video processing system will give you the presenter the same emails and options, so don't sign up yourself.  We want a 2nd set of eyes, redundancy, all that.  A great candidate is someone who was encouraging you to give the talk.  
+Reviewer role is someone who gets the dubious privilege to watch the video from start to finish and decide if it is good enough or needs fixing.  We just ask that they really watch it all and not get bored and stop watching.  This person will be most likely to have time as soon as it is published. It may be days before the presenter or the video crew get a chance to QA it.
 
 If someone decides it is good and clicks Approve, it will then be released to the public.
 
 If it needs fixing, it will be fixed and a new version posted.  This may take only a few hours for simple problems or days for something complicated. 
-
-If you need some level of control over the process of your video being released to the public, then you should ask not to have it released until you personally approve it.  We can accommodate this, and something of this nature does deserve a 2nd person to help out.  In the past this person has been from the company legal department. 
 
 Anyone can do this.  
 
@@ -31,3 +25,12 @@ Note: This does not block or slow down videos being released by the producers.  
 Don't worry about a burden of responsibility. If this bit falls apart, it doesn't break anything and your video will get processed eventually, which has been working pretty good for years.   
 
 More fluff:  I want to emphasize that each reviewer should only be responsible for one talk.  You only have one job: to catch any mistakes that might happen to this one video.  So this one video should get your complete attention.    
+
+# For Presenters
+
+Presenters should ask their social network: "Who wants to review my talk video before it is released to the public?" and give it to the first person that replies. 
+
+The video processing system will give both the presenter and the reviewer the same emails and options, so presenters should not be their own reviewer.  We want a 2nd set of eyes.  A great candidate is someone who was encouraging you to give the talk.  
+
+If you are a presenter who needs some level of control over the process of your video being released to the public, then you should ask not to have it released until you personally approve it.  We can accommodate this, and something of this nature does deserve a 2nd person to help out.  In the past the reviewer role has been assigned to a person from the company legal department. 
+
