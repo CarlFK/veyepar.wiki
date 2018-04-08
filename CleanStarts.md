@@ -1,5 +1,3 @@
-(Work In Progress...)
-
 Production of a video includes making it start nicely.   "Start" in this context is the time during witch everyone is transitioning from before the talk has started to after the talk has started.  It varies from talk to talk.  10 to 30 seconds is typical.
 
 We want the viewer to engage in the content being taught, not distracted by poor production quality.
@@ -8,6 +6,17 @@ This is true for the entire video, but the start is a hot spot for both troubles
 
 There are many things that can cause a poor start, such as:
 
+* Presenter getting their laptop hooked up
 * Mic and audio problems
-* Presenter engaging in small talk 
+* Presenter engaging in small talk
+* lack of clear introduction - can't tell if the dialogue is small talk or presentation.
 * The talk announcer (aka MC, Session Chair) including irrelevant dialogue, like details about lunch that are not at all interesting to anyone watching the video. 
+* someone off camera talking instead of the person at the lectern. 
+
+In general these problems don't have much impact on the local audience in the room.   Partly because they have additional insight into what is going on, they can see and hear everything in the room, not just what the camera and mic is picking up, and they have a lower expectation of perfection - they know it takes a bit of fiddling with laptops and mics, that will happen regardless of if it is part of the video or not.
+
+Solutions:
+
+Make a concerted effort to have a clean start.  
+
+Get all of the cruft over and done with before the talk starts, signal that the talk is starting so that the video producer knows where that point in time is.
