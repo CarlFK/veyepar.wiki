@@ -13,10 +13,13 @@ There are many things that can cause a poor start, such as:
 * The talk announcer (aka MC, Session Chair) including irrelevant dialogue, like details about lunch that are not at all interesting to anyone watching the video. 
 * someone off camera talking instead of the person at the lectern. 
 
-In general these problems don't have much impact on the local audience in the room.   Partly because they have additional insight into what is going on, they can see and hear everything in the room, not just what the camera and mic is picking up, and they have a lower expectation of perfection - they know it takes a bit of fiddling with laptops and mics, that will happen regardless of if it is part of the video or not.
+In general these problems don't have much impact on the local audience in the room.   The audience has additional insight into what is going on, they can see and hear everything in the room, not just what the camera and mic is picking up, and they have a lower expectation of perfection - they know it takes a bit of fiddling with laptops and mics, that will happen regardless of if it is part of the video or not.  The local audience will stay seated and not be too distracted.
 
 Solutions:
 
 Make a concerted effort to have a clean start.  
 
 Get all of the cruft over and done with before the talk starts, signal that the talk is starting so that the video producer knows where that point in time is.
+
+This can be accomplished if there is an MC (a person who asks everyone to take a seat, then announces the presenter) uses a check list, such at this one:
+https://veyepar.nextdayvideo.com/main/talk_intro.pdf/405/emwcon2018_talk_intro.pdf
