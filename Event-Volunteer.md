@@ -1,12 +1,14 @@
----
-title: event volunteer
-...
+This page serves as an entry point for Video Volunteer documentation. 
+
+We try to keep things consistent, but that's hard.  Not every event is live streamed, has the same number of cameras, has the same conference staff positions, etc.   For the main annual Debian conference, here is a more specialized version of the same thing:  https://debconf-video-team.pages.debian.net/docs/volunteer_roles.html
+
+# Are you interested in helping produce videos?
 
 Assuming there is a Video Crew who have taken care of the preparations,
-volunteering to help them is very easy. The system is designed to be
+volunteering to help is easy. The system is designed to be
 used by people with no experience in anything at all.
 
-Just let the Video Crew leader know you are interested, show up on
+Let the Video Crew leader know you are interested, show up on
 time, generally 30-60 min before showtime. The sooner you let them know
 the better. Months before is great, but last minute is fine too. The
 only reason someone will be turned away is when there are way too many
