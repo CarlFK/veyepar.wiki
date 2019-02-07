@@ -23,3 +23,6 @@ Get all of the cruft over and done with before the talk starts, signal that the 
 
 This can be accomplished if there is an MC (a person who asks everyone to take a seat, then announces the presenter) uses a check list, such at this one:
 https://veyepar.nextdayvideo.com/main/talk_intro.pdf/405/emwcon2018_talk_intro.pdf
+
+Examples of less then clean:
+https://video.fosdem.org/2019/H.1309/media_gstreamer_wpe.webm
