@@ -16,8 +16,8 @@ Tell me what time you think they will start talking, and for how long. I don't c
 * Presenter to email me
 ** Title
 ** Description
-** Name presenter uses for talks
-** [[Reviewer]] - email of someone to review the results. (Not you and not the presenter, ideally someone who is not at the event.)
+** Name presenter(s) uses for talks (will be used on title and description) 
+** [[Reviewer]] - email of someone to review the results.  
 
 * Someone to provide
 ** Date of talk
@@ -28,6 +28,7 @@ Tell me what time you think they will start talking, and for how long. I don't c
 * Someone to meet me at the event to help with loading/unloading
 ** I need a person to meet me at the curb when I show up.
 ** I need a number to call if no one is at the curb
+** Someone to escort me into the building and talk room.
 ** More details below: [[Asking-for-Videos#How_to_help]]
 
 == Sponsorship ==
