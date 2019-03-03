@@ -13,7 +13,7 @@
 * Set Stream title, Description, Category, and "(x) Custom more encoding options"
 * Advanced Options: 
 * * Recording date: first day of event
-* * [*] Automatically start the event when you start sending data 
+* * [ X ] Automatically start the event when you start sending data 
 * * Promotions: 1 Week before event
 * Create custom, reusable ingestion settings by using the "Reusable stream key"
 * Copy the Stream name/key from the YouTube page, email or IM it to Carl.
