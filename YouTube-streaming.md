@@ -10,10 +10,10 @@
 * Verify and validate the account (I'm not sure how...)
 * Create Click: "Live Streaming", "Events", "New Live Event"  
 * * https://www.youtube.com/my_live_events?action_create_live_event=1&ar=2
-* Set Stream title, Description and Category, "(x) Custom more encoding options"
+* Set Stream title, Description, Category, and "(x) Custom more encoding options"
 * Advanced Options: 
 * * Recording date: first day of event
-* * [x] Automatically start the event when you start sending data 
+* * [*] Automatically start the event when you start sending data 
 * * Promotions: 1 Week before event
 * Create custom, reusable ingestion settings by using the "Reusable stream key"
 * Copy the Stream name/key from the YouTube page, email or IM it to Carl.
