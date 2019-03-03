@@ -6,7 +6,7 @@
 
 # Labor:
 * Log into event’s YouTube account, go to "Live Dashboard":
-https://www.youtube.com/live_dashboard
+* * https://www.youtube.com/live_dashboard
 * Verify and validate the account (I'm not sure how...)
 * Create Click: "Live Streaming", "Events", "New Live Event"  
 https://www.youtube.com/my_live_events?action_create_live_event=1&ar=2
