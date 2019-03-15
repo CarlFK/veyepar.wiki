@@ -2,6 +2,10 @@ Production of a video includes making it start nicely.   "Start" in this context
 
 We want the viewer to engage in the content being taught, not distracted by poor production quality.
 
+We want to avoid this:  
+> I actually stopped the video and restarted it a couple times just to be sure I had not missed something at the beginning because it sounded as if the video was starting in the middle of the presentation.  I have been in conferences where this sort of disorganized start of a presentation occurs, but I never paid attention to the video recording of same. However, usually the speaker will right him/herself and say, something like, "Now that we have the Powerpoint running correctly, let me introduce myself....."
+
+
 This is true for the entire video, but the start is a hot spot for both troublesome content and poor editing choices.
 
 There are many things that can cause a poor start, such as:
