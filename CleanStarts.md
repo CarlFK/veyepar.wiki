@@ -26,7 +26,12 @@ Make a concerted effort to have a clean start.
 Get all of the cruft over and done with before the talk starts, signal that the talk is starting so that the video producer knows where that point in time is.
 
 This can be accomplished if there is an MC (a person who asks everyone to take a seat, then announces the presenter) uses a check list, such at this one:
-https://veyepar.nextdayvideo.com/main/talk_intro.pdf/405/emwcon2018_talk_intro.pdf
+* https://veyepar.nextdayvideo.com/main/talk_intro.pdf/405/emwcon2018_talk_intro.pdf
+
+Big Red Button:  someone presses it, it lights up to indicate "talk is in process" like "recording" or "live" over a recording studio. 
+* http://youtu.be/9B5Tj9FAT80  
+* https://smile.amazon.com/gp/product/B0791HFYTG/  uxcell Tap Lights LED Lamp Push Night Light - 3 AAA batteries. 
 
 Examples of less then clean:
-https://video.fosdem.org/2019/H.1309/media_gstreamer_wpe.webm
+* https://video.fosdem.org/2019/H.1309/media_gstreamer_wpe.webm
+* https://www.youtube.com/watch?v=MirG-vJOg04
