@@ -8,7 +8,7 @@ I am part of the [TimVideos.us](https://code.timvideos.us) organization.  "We wi
 * [Voctomix-Outcasts](https://github.com/CarlFK/voctomix-outcasts) - Custom Voctomix clients 
 
 # What to do
-Today: [Start Here](https://salsa.debian.org/carlfk-guest/ansible/blob/usb-reorg1/docs/usb.rst#quick-start)
+Today: [Start Here](https://salsa.debian.org/carlfk-guest/ansible/blob/usb-reorg1/docs/usb_quick_start.rst)
 
 We are continually hacking and would prefer you dive into the cutting edge development that isn't as rock solid as what we use in production.   This software has an extremely small user base, so it needs all the QA it can get.   That should concern you, but we a good job of maintaining stability; both in being conservative about adding features and development, testing, packaging stable releases. 
 
