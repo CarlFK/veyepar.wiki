@@ -1,5 +1,3 @@
-# https://github.com/CarlFK/veyepar/wiki/System-Stack
-
 I am part of the [TimVideos.us](https://code.timvideos.us) organization.  "We wish to develop a system where everyone has the ability to record presentations and host live remote participants across the globe."
 
 # The Components
