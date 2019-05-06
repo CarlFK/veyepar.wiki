@@ -11,6 +11,7 @@ I am part of the [TimVideos.us](https://code.timvideos.us) organization.  "We wi
 Today the place to start has not been merged into master yet, so do this:
 ```
 git clone https://salsa.debian.org/carlfk-guest/ansible.git
+cd ansible
 git checkout usb-reorg1
 ```
 And then continue with:
