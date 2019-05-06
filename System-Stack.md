@@ -8,10 +8,10 @@ I am part of the [TimVideos.us](https://code.timvideos.us) organization.  "We wi
 * [Voctomix-Outcasts](https://github.com/CarlFK/voctomix-outcasts) - Custom Voctomix clients 
 
 # What to do
-Today the place to start has not been merged into master yet, so do this:
+Today the place to start has not been merged into master yet, so use this git checkout instead:
 ```
 git clone https://salsa.debian.org/carlfk-guest/ansible.git
-cd ansible
+cd ansible/usbinst
 git checkout usb-reorg1
 ```
 And then continue with:
