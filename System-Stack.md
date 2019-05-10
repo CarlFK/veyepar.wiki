@@ -8,7 +8,10 @@ I am part of the [TimVideos.us](https://code.timvideos.us) organization.  "We wi
 * [Voctomix-Outcasts](https://github.com/CarlFK/voctomix-outcasts) - Custom Voctomix clients 
 
 # What to do
-Today the place to start has not been merged into master yet, so use this git checkout instead:
+Today the place to start has not been merged into master yet, and what is below is broken :fire: 
+The Start Here procedure defaults to a hosted git repo as a file store.  You can override that, but that is out of scope for the *simple* Start Here, so lets wait for someone to merge and then all will be better.  I think.
+
+but hey, if you insist, use this git checkout:
 ```
 git clone https://salsa.debian.org/carlfk-guest/ansible.git
 cd ansible/usbinst
