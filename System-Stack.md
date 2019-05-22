@@ -7,18 +7,9 @@ I am part of the [TimVideos.us](https://code.timvideos.us) organization.  "We wi
 * [Voctomix](https://github.com/voc/voctomix) - Full-HD Software Live-Video-Mixer in python
 * [Voctomix-Outcasts](https://github.com/CarlFK/voctomix-outcasts) - Custom Voctomix clients 
 
-# What to do
-Today the place to start has not been merged into master yet, and what is below is broken :fire: 
-The Start Here procedure defaults to a hosted git repo as a file store.  You can override that, but that is out of scope for the *simple* Start Here, so lets wait for someone to merge and then all will be better.  I think.
-
-but hey, if you insist, use this git checkout:
-```
-git clone https://salsa.debian.org/carlfk-guest/ansible.git
-cd ansible/usbinst
-git checkout usb-reorg1
-```
-And then continue with:
-https://salsa.debian.org/carlfk-guest/ansible/blob/usb-reorg1/docs/usb_quick_start.rst
+# What to do first
+Today the place to start is here:
+https://debconf-video-team.pages.debian.net/ansible/usb_install/usb_quick_start.html
 
 We are continually hacking and would prefer you dive into the cutting edge development that isn't as rock solid as what we use in production.   This software has an extremely small user base, so it needs all the QA it can get.   That should concern you, but we do a good job of maintaining stability; both in being conservative about adding features and development, testing, packaging stable releases. 
 
