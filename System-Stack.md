@@ -6,6 +6,8 @@ I am part of the [TimVideos.us](https://code.timvideos.us) organization.  "We wi
 * [HDMI2USB](https://hdmi2usb.tv) - Open Hardware device used to capture the presentation. 
 * [Voctomix](https://github.com/voc/voctomix) - Full-HD Software Live-Video-Mixer in python
 * [Voctomix-Outcasts](https://github.com/CarlFK/voctomix-outcasts) - Custom Voctomix clients 
+* [DeckLink Mini Recorder](https://www.blackmagicdesign.com/products/decklink/techspecs/W-DLK-06) closed source sdi/hdmi capture card.
+
 
 # What to do first
 Today the place to start is here:
