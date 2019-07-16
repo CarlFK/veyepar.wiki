@@ -2,6 +2,9 @@ Updates to https://www.pyohio.org/2019/events/hackfest/
 
 Good news, everything is going as planned.
 
+Windows users should get a head start on getting the tools setup:
+https://github.com/timvideos/litex-buildenv/wiki/Bash-On-Windows 
+
 If you know something about FGPA and Linux modules, maybe you can take this on:
 https://github.com/timvideos/litex-buildenv/wiki/FPGA_Linux_module
 
