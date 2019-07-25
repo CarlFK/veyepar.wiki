@@ -5,6 +5,12 @@ Good news, everything is going as planned.
 Windows users should get a head start on getting the tools setup:
 https://github.com/timvideos/litex-buildenv/wiki/Bash-On-Windows 
 
+> _florent_: The README should gives direction on how to get started.
+> The quick start guide explain how to install things a run the lxsim. 
+> This allow testing things without installing a FPGA toolchain (only verilator) .
+> You can also find some introduction to FPGA/Migen/LiteX here: https://github.com/litex-hub/fpga_101
+
+
 If you know something about FGPA and Linux modules, maybe you can take this on:
 https://github.com/timvideos/litex-buildenv/wiki/FPGA_Linux_module
 
