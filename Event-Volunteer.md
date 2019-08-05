@@ -1,6 +1,12 @@
-This page serves as an entry point for Video Volunteer documentation. 
+This page serves as *an* entry point for Video Volunteer documentation.
+ 
+There are many entry points, depending on the event and audience.  This is not how to do video yourself.  For that,  [QuickStart](https://debconf-video-team.pages.debian.net/ansible/usb_install/usb_quick_start.html)
+
+**Summary**: The only skill needed is show up on time and pay attention.   The rest of this gives you an idea of what you will be doing once you show up.
 
 We try to keep things consistent, but that's hard.  Not every event is live streamed, has the same number of cameras, has the same conference staff positions, etc.   For the main annual Debian conference, here is a more specialized version of the same thing:  https://debconf-video-team.pages.debian.net/docs/volunteer_roles.html
+
+Note: This text was written when DVswitch was the video mixer being used.   We now use Voctomix, which is about the same.  Some day we may update this page with more than this note.  but not today.
 
 # Are you interested in helping produce videos?
 
