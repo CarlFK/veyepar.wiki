@@ -15,7 +15,7 @@ https://debconf-video-team.pages.debian.net/ansible/usb_install/usb_quick_start.
 
 We are continually hacking and would prefer you dive into the cutting edge development that isn't as rock solid as what we use in production.   This software has an extremely small user base, so it needs all the QA it can get.   That should concern you, but we do a good job of maintaining stability; both in being conservative about adding features and development, testing, packaging stable releases. 
 
-You will want to start with test feeds, then add some input devices (camera, hdmi2usb, audio, etc) in a relaxed environment  You will likely spend an hour or two trying things and fiddling to get things just right.   You don't want to do that while a live presentation is waiting for you.   
+You will want to start with test feeds, then add some input devices (camera, hdmi2usb, audio, etc) in a relaxed environment.  You will likely spend an hour or two trying things and fiddling to get things just right.   You don't want to do that while a live presentation is waiting for you.   
 
 Get comfortable posting a video of your fish bowl, or have a friend come over and give a talk to an empty room.
 
