@@ -3,7 +3,7 @@ Veyepar is not a traditional NLE, it is hardly an editor at all.  It collects da
 This page explains that process.
 
 1. Download the generated cutlist, assets and proxy files.
-1. Open the .mlt in Shotcut, make changes, Save (the cutlist.  No need to encode, you don't have the right sources)
+1. File/Open (don't use +Add to playlist or timeline) the .mlt in Shotcut, make changes, Save (the cutlist.  No need to encode, you don't have the high quality sources)
 1. Send the updated .mlt file along with any additional asset files (png's or audio files that have been added.)
 
 These files get put in place for veyepar/mlt to process using the original files from Voctomix.   The output from that is then in place for veyepar to process (upload, review, notify, etc.)
