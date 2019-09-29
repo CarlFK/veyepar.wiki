@@ -12,6 +12,9 @@ I am part of the [TimVideos.us](https://code.timvideos.us) organization.  "We wi
 # What to do first
 Today the place to start is here:
 https://debconf-video-team.pages.debian.net/ansible/usb_install/usb_quick_start.html
+Do what that one page describes: make the usb stick, make the machine, see the test patterns.  After that, the next step depends on your goals, so more reading and talking and less doing.  spending time fighting with hardware you don't have or don't want to use isn't a good use of your time.
+
+The state of things and how you should engage them:
 
 We are continually hacking and would prefer you dive into the cutting edge development that isn't as rock solid as what we use in production.   This software has an extremely small user base, so it needs all the QA it can get.   That should concern you, but we do a good job of maintaining stability; both in being conservative about adding features and development, testing, packaging stable releases. 
 
