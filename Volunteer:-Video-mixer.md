@@ -10,7 +10,7 @@ Pre-Day Check:
 For each talk:
 1. If the presenter has not given permission to record, walk up with clipboard, "I don't have permission to record you, can you confirm your preference?" Hand them clipboard and pen, point to the Yes/No area.  If they say No, work out if you should record it anyway in case they change their mind.  The presenter has the final word.
 1.  Sound check - when the **presenter** (not the MC) has done a sound check ("hello video crew"
- is fine) Levels should be be between -20 and -5.
+ is fine) Levels should be be between -20 and -5.   This not only dials in levels, but makes sure the presenter has a mic, it is on, etc.
 1. Talk title - if it is the right talk (small change is OK, rescheduled talk write in the correct title.)
 1. pre talk mixer composition: Side-by-Side (this lets us see what happened in the room later, and is an OK setup in the event that you have to run off and no one takes over.)
 1. Start:
