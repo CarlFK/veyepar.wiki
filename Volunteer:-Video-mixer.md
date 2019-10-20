@@ -19,10 +19,10 @@ If the talk doesn't start, ask for the big red button to be reset.
 If you clicked and the talk doesn't start, that's OK.  
 Wait for the talk to start and click Cut again when it does.
 There may not be a big red button, or no on understands how to use it.  Click Cut when the talk starts.
- * Once you are sure the talk has really started, write the HH_MM_SS as seen in the cutlist log window. Do not write some other time, even if you think it is incorrect.   In this case leave a note like "10 sec late :("
+  * Once you are sure the talk has really started, write the HH_MM_SS as seen in the cutlist log window. Do not write some other time, even if you think it is incorrect.   In this case leave a note like "10 sec late :("
 1. during the talk: 
- * use your judgement about what is best: switch to slides when they are updated, switch to camera when slides get boring.  
- * if something happens that needs attention later, ( there is a 10 min break, the presenter's laptop reboots, the battery runs out in the mic, etc.)  hit Cut(T) and write E: HH_MM_SS in the blank area with a few words about whats going on.  when it is over, Cut(T) and write S: HH_MM_SS under the E:HH_MM_SS. (the E/S may seem backwards, but it is a chunk being excluded, so the first time is when the good stuff Ends, and the 2nd time is when it starts again.)
+  * use your judgement about what is best: switch to slides when they are updated, switch to camera when slides get boring.  
+  * if something happens that needs attention later, ( there is a 10 min break, the presenter's laptop reboots, the battery runs out in the mic, etc.)  hit Cut(T) and write E: HH_MM_SS in the blank area with a few words about whats going on.  when it is over, Cut(T) and write S: HH_MM_SS under the E:HH_MM_SS. (the E/S may seem backwards, but it is a chunk being excluded, so the first time is when the good stuff Ends, and the 2nd time is when it starts again.)
 1. End: when the talk ends, and the applause dies down, Cut(T).  Wait to see if there are questions. If there are, ignore that cut and click again when there are no more questions.  Write HH_MM_SS, this is when the video should end.
 
 
