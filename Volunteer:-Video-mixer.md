@@ -14,16 +14,15 @@ For each talk:
 1. Talk title - if it is the right talk (small change is OK, rescheduled talk write in the correct title.)
 1. pre talk mixer composition: Side-by-Side (this lets us see what happened in the room later, and is an OK setup in the event that you have to run off and no one takes over.)
 1. Start:
-  * When someone hits the big red button (or you think the talk is starting) Click the Voctomix Cut button (or hit T.)
-If the talk doesn't start, ask for the big red button to be reset.
-If you clicked and the talk doesn't start, that's OK.  
-Wait for the talk to start and click Cut again when it does.
-There may not be a big red button, or no on understands how to use it.  Click Cut when the talk starts.
-  * Once you are sure the talk has really started, write the HH_MM_SS as seen in the cutlist log window. Do not write some other time, even if you think it is incorrect.   In this case leave a note like "10 sec late :("
+ * When someone hits the big red button (or you think the talk is starting) Click the Voctomix Cut button (T for cuT is the hotkey).
+  * If the talk doesn't start, ask for the big red button to be reset to off.
+  * If you Cut and the talk doesn't start, that's OK.  Wait for the talk to start and click Cut again when it does.
+  * There may not be a big red button, or no on understands how to use it.  Click Cut when the talk starts.
+ * Once you are sure the talk has really started, write the HH_MM_SS as seen in the cutlist log window. Do not write some other time, even if you think it is incorrect.   In this case leave a note like "10 sec late :("
 6. during the talk: 
   * use your judgement about what is best: switch to slides when they are updated, switch to camera when slides get boring.  
-  * if something happens that needs attention later, ( there is a 10 min break, the presenter's laptop reboots, the battery runs out in the mic, etc.)  hit Cut(T) and write E: HH_MM_SS in the blank area with a few words about whats going on.  when it is over, Cut(T) and write S: HH_MM_SS under the E:HH_MM_SS. (the E/S may seem backwards, but it is a chunk being excluded, so the first time is when the good stuff Ends, and the 2nd time is when it starts again.)
-7. End: when the talk ends, and the applause dies down, Cut(T).  Wait to see if there are questions. If there are, ignore that cut and click again when there are no more questions.  Write HH_MM_SS, this is when the video should end.
+  * if something happens that needs attention later, (there is a 10 min break, the presenter's laptop reboots, the battery runs out in the mic, etc.)  hit Cut and write E: HH_MM_SS in the blank area with a few words about whats going on.  when it is over, Cut and write S: HH_MM_SS under the E:HH_MM_SS. (the E/S may seem backwards, but it is a chunk being excluded, so the first time is when the good stuff Ends, and the 2nd time is when it starts again.)
+7. End: when the talk ends, and the applause dies down, Cut.  Wait to see if there are questions. If there are, ignore that cut and click again when there are no more questions.  Write HH_MM_SS, this is when the video should end.
 
 
 
