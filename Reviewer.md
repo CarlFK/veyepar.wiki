@@ -28,7 +28,7 @@ Anyone can do this.
 - the video looks like this:  ![bad encode screenshot](https://raw.githubusercontent.com/CarlFK/veyepar/master/docs/bad-encode.png)
 - the video sounds like that above image.
   
-These are examples, not an exhaustive list.  If you see something that you think should be fixed, then we will hold off releasing it and look into it.  We may decide it is ok, or as good as it will get and release it anyway, but this is how we catch the problems that can be fixed.
+These are examples, not an exhaustive list.  If you see something that you think should be fixed, then we will hold off releasing it and look into it.  We may decide it is OK, or as good as it will get and release it anyway, but this is how we catch the problems that can be fixed.
 
 Anyone can review a video.  Ideally someone who is interested in the topic of the video, and be able to review it promptly.  
 
@@ -50,6 +50,6 @@ If you are a presenter who needs some level of control over the process of your 
 
 Presenters should ask their social network: "Who wants to review my talk video before it is released to the public?" and give it to the first person that replies. 
 
-If there is a talk selection committee, a person advocating for a talks acceptance is a good candidate to be the reviewer, or to find a reviewer.  Most talks involve a subject that has some sort of comunity, someone from the comunity is a good candidate to be the reviewer. 
+If there is a talk selection committee, a person advocating for a talks acceptance is a good candidate to be the reviewer, or to find a reviewer.  If the talk involves a subject that has some sort of community, someone from the community is a good candidate to be the reviewer. 
 
 
