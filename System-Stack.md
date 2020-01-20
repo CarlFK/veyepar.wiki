@@ -13,17 +13,22 @@ I am part of the [TimVideos.us](https://code.timvideos.us) organization.  "We wi
 # What to do first
 Today the place to start is here:
 https://debconf-video-team.pages.debian.net/ansible/usb_install/usb_quick_start.html
-Do what that one page describes: make the usb stick, make the machine, see the test patterns.  After that, the next step depends on your goals, so more reading and talking and less doing.  spending time fighting with hardware you don't have or don't want to use isn't a good use of your time.
+It should take about 20-30 minutes to do what that one page describes: make the usb stick, make the machine, see the test patterns.  
+
+After that, the next steps depends on your goals.  
 
 The state of things and how you should engage them:
 
-We are continually hacking and would prefer you dive into the cutting edge development that isn't as rock solid as what we use in production.   This software has an extremely small user base, so it needs all the QA it can get.   That should concern you, but we do a good job of maintaining stability; both in being conservative about adding features and development, testing, packaging stable releases. 
+Stable released packages deployed by Ansible is what you should try to use first.   That will get you functional sooner than using git master and be easier to get help with.  Once you have a working setup, then it will be great if you try out master.   I personally use master in production for small events that can tolerate a bit of disruption, although we keep master pretty stable too.
 
-You will want to start with test feeds, then add some input devices (camera, hdmi2usb, audio, etc) in a relaxed environment.  You will likely spend an hour or two trying things and fiddling to get things just right.   You don't want to do that while a live presentation is waiting for you.   
+# What to do Next
 
-Get comfortable posting a video of your fish bowl, or have a friend come over and give a talk to an empty room.
+Hook up a camera: https://debconf-video-team.pages.debian.net/ansible/simple_setup/voctomix.html
+Expect to spend 2 hours the first time.
 
-Then you are ready to try 1 or 2 talks at a user group.   Don't promise anyone any results.  I am not aware of anyone doing a good job on the first try.
+This is where hardware details become important.   A camera with a usb connector may not be a UVC video over usb device.  If it is, it may not use the default compression/colorspace/fps/etc and the process that consumes that data may not auto detect it correctly. (Avoid relying on auto detect, it may detect something else when you are not expecting it.)
+
+Try making a video of a talk at a local user group.   Don't promise anyone any results.  I am not aware of anyone doing a good job on the first try.
 
 Chat with us: #TimVideos on freenode
 (If you don't know what IRC is.. Start Here: https://wiki.pumpingstationone.org/IRC#Matrix
