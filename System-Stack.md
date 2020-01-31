@@ -44,4 +44,10 @@ cd ansible/usbinst/
 ./mk_usb_installer.sh /dev/sdx configs/development.cfg
 ./http_server.sh
 ```
-The last line turns your laptop into a web server that the installer will try to pull files from.  'Try' because it uses your box's hostname, and if your local DNS doesn't resolve the hostname, it won't work.  You can read more about [Hosting Files](https://debconf-video-team.pages.debian.net/ansible/usb_install/usb_or_pxe.html#hosting-files)
+The last line turns your laptop into a web server that the installer will try to pull files from.  'Try' because it uses your box's hostname, and if your local DNS doesn't resolve the hostname, it won't work.  Read about [Hosting Files](https://debconf-video-team.pages.debian.net/ansible/usb_install/usb_or_pxe.html#hosting-files).
+
+Things to edit: 
+ * syslinux.cfg on the usb stick (like url=foo:8007) 
+ * roles/tftp-server/files/d-i/preseed_local_debian.cfg - answers to installer prompts: password, disk, timezone
+ * roles/tftp-server/files/scripts/late_command.cfg - what git repo/branch that hold your playbooks and inventory.
+
