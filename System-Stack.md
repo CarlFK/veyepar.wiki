@@ -39,12 +39,13 @@ PS1 because I have that page handy and no one has made one for TimVideos.)
 The usb_quick_start is great for getting something working, but it isn't great for hacking on. 
 Here are some steps to get you the 'same thing' hacker version:
 
-fork https://salsa.debian.org/debconf-video-team/ansible
-
+Fork https://salsa.debian.org/debconf-video-team/ansible, 
+now using my fork as an example:
 ```
 git clone https://salsa.debian.org/carlfk-guest/ansible
 cd ansible
-vim roles/tftp-server/files/scripts/late_command.cfg # set playbook_repo="https://salsa.debian.org/carlfk-guest/ansible"
+vim roles/tftp-server/files/scripts/late_command.cfg 
+# set playbook_repo="https://salsa.debian.org/carlfk-guest/ansible"
 cd usbinst/
 ./mk_usb_installer.sh /dev/sdx configs/development.cfg
 ./http_server.sh
