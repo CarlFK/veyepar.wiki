@@ -57,3 +57,16 @@ Things to edit:
  * roles/tftp-server/files/d-i/preseed_local_debian.cfg - answers to installer prompts: password, disk, timezone
  * roles/tftp-server/files/scripts/late_command.cfg - what git repo/branch that hold your playbooks and inventory.
 
+# I just want to see if my device works with Voctomix
+For production you should edit the Ansible inventory and setup the parameters needed for the equipment you will be using. aka your inventory :p   But that is tricky if it is new and unfamiliar stuff, so here is how to swap out a test source for the real deal.  
+
+ * Stop one of the test pattern systemd services:
+`systemctl --user stop videoteam-ingest-0.service`
+
+ * Once that is stopped. do a quick test to make sure you can manually run ingest.py: `/usr/bin/voctomix-ingest` 
+No parameters defaults to a test pattern and beeping audio.  Once you have confirmed that works, ^c to exit, 
+
+ * Now try with ingesting the video signal from some hardware: 
+`/usr/bin/voctomix-ingest --video-source hdmi2usb`
+
+That should read from /dev/video0 with the needed parameters and send to voctocore, and voctogui should display it.
