@@ -58,7 +58,9 @@ Things to edit:
  * roles/tftp-server/files/scripts/late_command.cfg - what git repo/branch that hold your playbooks and inventory.
 
 # I just want to see if my device works with Voctomix
-For production you should edit the Ansible inventory and setup the parameters needed for the equipment you will be using. aka your inventory :p   But that is tricky if it is new and unfamiliar stuff, so here is how to swap out a test source for the real deal.  
+For production you should edit the above Ansible inventory and setup the parameters needed for the equipment you will be using. aka your inventory :p   But that is tricky if it is new and unfamiliar stuff, so here is how to swap out a test source for the real deal.  
+
+ * Setup a working voctomix with test patterns, like [What to do first](#what-to-do-first) (If the test pattern system isn't working you will have no idea if your device is working or not.)
 
  * Stop one of the test pattern systemd services:
 `systemctl --user stop videoteam-ingest-0.service`
