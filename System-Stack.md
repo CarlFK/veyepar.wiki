@@ -54,10 +54,10 @@ The last line turns your laptop into a web server that the installer will try to
 
 Things to edit: 
  * syslinux.cfg on the usb stick (like url=foo:8007) 
- * roles/tftp-server/files/d-i/preseed_local_debian.cfg - answers to installer prompts: password, disk, timezone
- * roles/tftp-server/files/scripts/late_command.cfg - what git repo/branch that hold your playbooks and inventory.
+ * roles/pxe/tftp-server/files/d-i/preseed_local_debian.cfg - answers to installer prompts: password, disk, timezone
+ * roles/pxe/tftp-server/files/scripts/late_command.cfg - what git repo/branch that hold your playbooks and inventory.
 
-# I just want to see if my device works with Voctomix
+# Test if a device works with Voctomix
 For production you should edit the above Ansible inventory and setup the parameters needed for the equipment you will be using. aka your inventory :p   But that is tricky if it is new and unfamiliar stuff, so here is how to swap out a test source for the real deal.  
 
  * Setup a working voctomix with test patterns, like [What to do first](#what-to-do-first) (If the test pattern system isn't working you will have no idea if your device is working or not.)
@@ -68,7 +68,7 @@ For production you should edit the above Ansible inventory and setup the paramet
  * Once that is stopped. do a quick test to make sure you can manually run ingest.py: `/usr/bin/voctomix-ingest` 
 No parameters defaults to a test pattern and beeping audio.  Once you have confirmed that works, ^c to exit, 
 
- * Now try with ingesting the video signal from some hardware: 
+ * Now try with ingesting the video signal from the hardware.  Example, the hdmi2usb (aka Opsis or frame grabber):
 `/usr/bin/voctomix-ingest --video-source hdmi2usb`
 
 That should read from /dev/video0 with the needed parameters and send to voctocore, and voctogui should display it.
