@@ -44,7 +44,7 @@ now using my fork as an example:
 ```
 git clone https://salsa.debian.org/carlfk-guest/ansible
 cd ansible
-vim roles/tftp-server/files/scripts/late_command.cfg 
+vim roles/pxe/tftp-server/files/scripts/late_command.cfg 
 # set playbook_repo="https://salsa.debian.org/carlfk-guest/ansible"
 cd usbinst/
 ./mk_usb_installer.sh /dev/sdx configs/development.cfg
