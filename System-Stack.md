@@ -72,3 +72,7 @@ No parameters defaults to a test pattern and beeping audio.  Once you have confi
 `/usr/bin/voctomix-ingest --video-source hdmi2usb`
 
 That should read from /dev/video0 with the needed parameters and send to voctocore, and voctogui should display it.
+
+# More install docs:
+
+ * https://debconf-video-team.pages.debian.net/ansible/simple_setup/voctomix.html
