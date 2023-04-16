@@ -1,9 +1,9 @@
 #### Contents
-- [Summary](#Summary)
-- [For Reviewers](#For_Reviewers)
-- [For Conference Organizers](#For_Conference+_Organizers)
-- [For Presenters](#For_Presenters)
-- [Recruiting](#Recruiting)
+- [Summary](#summary)
+- [For Reviewers](#for-reviewers)
+- [For Conference Organizers](#for-conference-rganizers)
+- [For Presenters](#for-presenters)
+- [Recruiting](#recruiting)
 
 
 # Summary 
@@ -25,7 +25,8 @@ Anyone can do this.
 - Bad sound.  Sometimes the connection from the PA system to the recording system goes bad. 
 - Someone says "oh, please don't include that in the video?"
 - Someone gives out someone's phone number, password.
-- the video looks like this:  ![bad encode screenshot](https://raw.githubusercontent.com/CarlFK/veyepar/master/docs/bad-encode.png)
+- the video looks like this:
+-  ![bad encode screenshot](https://raw.githubusercontent.com/CarlFK/veyepar/master/docs/bad-encode.png)
 - the video sounds like that above image.
   
 These are examples, not an exhaustive list.  If you see something that you think should be fixed, then we will hold off releasing it and look into it.  We may decide it is OK, or as good as it will get and release it anyway, but this is how we catch the problems that can be fixed.
