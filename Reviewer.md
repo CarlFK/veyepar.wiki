@@ -25,10 +25,10 @@ Anyone can do this.
 - Bad sound.  Sometimes the connection from the PA system to the recording system goes bad. 
 - Someone says "oh, please don't include that in the video?"
 - Someone gives out someone's phone number, password.
-- the video looks like this:
+- The video looks like this:
 -  ![bad encode screenshot](https://raw.githubusercontent.com/CarlFK/veyepar/master/docs/bad-encode.png)
-- the video sounds like that above image
-- there is not video, maybe not even a page about the video. (This can happen if a video violates policy, or a flying saucer full of internet cats eats it.)
+- The video sounds like that above image
+- There is no video, maybe not even a page about the video. (This can happen if a video violates policy, or a flying saucer full of internet cats eats it.)
   
 These are examples, not an exhaustive list.  If you see something that you think should be fixed, then we will hold off releasing it and look into it.  We may decide it is OK, or as good as it will get and release it anyway, but this is how we catch the problems that can be fixed.
 
@@ -56,6 +56,6 @@ Presenters should ask their social network:
 
 **Who wants to review my talk video before it is released to the public?  A private screening at the cost of being responsible for watching and assessing pass/fail/critique which is easy compared to the task of preparing and delivering the presentation.**
 
-If there is a talk selection committee, a person advocating for a talks acceptance is a good candidate to be the reviewer, or to find a reviewer.  If the talk involves a subject that has some sort of community, someone from the community is a good candidate to be the reviewer. 
+If there is a talk selection committee, a person advocating for a talks acceptance is a good candidate to be the reviewer, or to find a reviewer.  If the talk involves a subject that has some sort of community, someone from the community who was not able to attend the live event is a good candidate to be the reviewer.  Provided they are limited to just one video.
 
 
