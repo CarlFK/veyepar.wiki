@@ -1,7 +1,7 @@
 #### Contents
 - [Summary](#summary)
 - [For Reviewers](#for-reviewers)
-- [For Conference Organizers](#for-conference-rganizers)
+- [For Conference Organizers](#for-conference-organizers)
 - [For Presenters](#for-presenters)
 - [Recruiting](#recruiting)
 
@@ -27,7 +27,7 @@ Anyone can do this.
 - Someone gives out someone's phone number, password.
 - the video looks like this:
 -  ![bad encode screenshot](https://raw.githubusercontent.com/CarlFK/veyepar/master/docs/bad-encode.png)
-- the video sounds like that above image.
+- the video sounds like that above image
   
 These are examples, not an exhaustive list.  If you see something that you think should be fixed, then we will hold off releasing it and look into it.  We may decide it is OK, or as good as it will get and release it anyway, but this is how we catch the problems that can be fixed.
 
@@ -39,7 +39,9 @@ This does not block or slow down videos being released by the producers.  It hel
 
 Don't worry about a burden of responsibility. If this bit falls apart, it doesn't break anything and your video will get processed eventually, which has been working pretty good for years.   
 
-More fluff:  I want to emphasize that each reviewer should only be responsible for one talk.  You only have one job: to catch any mistakes that might happen to this one video.  So this one video should get your complete attention.    
+More fluff:  I want to emphasize that each reviewer should only be responsible for one talk.  The reviewer only has one job: to catch any mistakes that might happen to this one video.  This one video should get their complete attention.  "All the videos" is an unreasonable task as it requires discovering what the actual set of videos is, which typically has edge cases like: Opening comments, Lunch announcements, committee meeting, and that thing someone schedules at the last minute.  
+
+For the Comp Sci folk: Having a 1:1 relation between reviewer and video is O(1) complexity, as where anything else is O(n) complexity.  (This may not be exactly accurate, but it gets the point across.) 
 
 # For Presenters
 
@@ -49,7 +51,9 @@ If you are a presenter who needs some level of control over the process of your 
 
 # Recruiting 
 
-Presenters should ask their social network: "Who wants to review my talk video before it is released to the public?" and give it to the first person that replies. 
+Presenters should ask their social network: 
+
+**Who wants to review my talk video before it is released to the public?  A private screening at the cost of being responsible for watching and assessing pass/fail/critique which is easy compared to the task of preparing and delivering the presentation.**
 
 If there is a talk selection committee, a person advocating for a talks acceptance is a good candidate to be the reviewer, or to find a reviewer.  If the talk involves a subject that has some sort of community, someone from the community is a good candidate to be the reviewer. 
 
