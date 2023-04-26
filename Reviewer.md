@@ -28,6 +28,7 @@ Anyone can do this.
 - the video looks like this:
 -  ![bad encode screenshot](https://raw.githubusercontent.com/CarlFK/veyepar/master/docs/bad-encode.png)
 - the video sounds like that above image
+- there is not video, maybe not even a page about the video. (This can happen if a video violates policy, or a flying saucer full of internet cats eat it.)
   
 These are examples, not an exhaustive list.  If you see something that you think should be fixed, then we will hold off releasing it and look into it.  We may decide it is OK, or as good as it will get and release it anyway, but this is how we catch the problems that can be fixed.
 
