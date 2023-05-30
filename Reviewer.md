@@ -12,6 +12,8 @@ Reviewer role is someone who gets the dubious privilege to watch the video from 
 
 # For Reviewers
 
+Anyone can review a video.  Ideally, a reviewer is someone who is interested in the topic of the video enough to watch it start to finish and is eagar review it promptly.  
+
 If someone decides it is good and clicks Approve, it will then be released to the public.
 
 If it needs fixing, it will be fixed and a new version posted.  This may take only a few hours for simple problems or days for something complicated. 
@@ -32,7 +34,6 @@ Anyone can do this.
   
 These are examples, not an exhaustive list.  If you see something that you think should be fixed, then we will hold off releasing it and look into it.  We may decide it is OK, or as good as it will get and release it anyway, but this is how we catch the problems that can be fixed.
 
-Anyone can review a video.  Ideally, a reviewer is someone who is interested in the topic of the video, and will be able to review it promptly.  
 
 # For Conference Organizers 
 
