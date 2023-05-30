@@ -18,8 +18,6 @@ If someone decides it is good and clicks Approve, it will then be released to th
 
 If it needs fixing, it will be fixed and a new version posted.  This may take only a few hours for simple problems or days for something complicated. 
 
-Anyone can do this.  
-
 ### Things that might need fixing:
 - The title is wrong. (Spelled wrong, title of a different talk, text is chopped off because it is too long and doesn't fit. etc.)
 - There is 10 min of break in the middle.  Or the end.  Or the beginning. 
