@@ -1,6 +1,6 @@
 I am part of the [TimVideos.us](https://code.timvideos.us) organization.  "We wish to develop a system where everyone has the ability to record presentations and host live remote participants across the globe."
 
-What is listed here is everything we use for a full multi day multi track conference.  
+What is listed here is everything we use for a full multi day multi track conference.  Not all of it is needed to produce a video, but ROI on learning pays off the moment you don't have to mix slides in post.  And it is more fun to engage our community, we like helping.
 
 # The Components
 * [Debian Conference Video Team](https://salsa.debian.org/debconf-video-team/ansible) - Ansible playbooks, documented procedures, over a decade of experience. 
