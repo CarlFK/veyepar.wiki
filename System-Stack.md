@@ -21,18 +21,18 @@ After that, the next steps depends on your goals.
 
 The state of things and how you should engage them:
 
-Stable released packages deployed by Ansible is what you should try to use first.   That will get you functional sooner than using git master and be easier to get help with.  Once you have a working setup, then it will be great if you try out master.   I personally use master in production for small events that can tolerate a bit of disruption, although we keep master pretty stable too.
+Stable released packages deployed by Ansible is what you should try to use first.   That will get you functional sooner than using trunk and be easier to get help with.  Once you have a working setup, then it will be great if you try out trunk.   I personally use trunk in production for small events that can tolerate a bit of disruption, although we keep trunk pretty stable too.
 
 # What to do Next
 
 Hook up a camera: https://debconf-video-team.pages.debian.net/ansible/simple_setup/voctomix.html
 Expect to spend 2 hours the first time.
 
-This is where hardware details become important.   A camera with a usb connector may not be a UVC video over usb device.  If it is, it may not use the default compression/colorspace/fps/etc and the process that consumes that data may not auto detect it correctly. (Avoid relying on auto detect, it may detect something else when you are not expecting it.)
+This is where hardware details become important.   A camera with a usb connector may not be a UVC video over usb device.  If it is, it may not use the default compression/colorspace/fps/etc and the process that consumes that data may not auto detect it correctly. (Avoid relying on auto detect, it may someday detect the wrong thing.)
 
-Try making a video of a talk at a local user group.   Don't promise anyone any results.  I am not aware of anyone doing a good job on the first try.
+Try making a video of a talk at a local user group.   The smaller the better as you will likely be a bit disruptive as you figure things out, like where to put the tripod.   Which is fine, we were all rookies first.
 
-Chat with us: #TimVideos on freenode
+Chat with us: #TimVideos on libre.chat 
 (If you don't know what IRC is.. Start Here: https://wiki.pumpingstationone.org/IRC#Matrix
 PS1 because I have that page handy and no one has made one for TimVideos.)
 
