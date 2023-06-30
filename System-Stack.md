@@ -1,13 +1,15 @@
 I am part of the [TimVideos.us](https://code.timvideos.us) organization.  "We wish to develop a system where everyone has the ability to record presentations and host live remote participants across the globe."
 
+What is listed here is everything we use for a full multi day multi track conference.  
+
 # The Components
 * [Debian Conference Video Team](https://salsa.debian.org/debconf-video-team/ansible) - Ansible playbooks, documented procedures, over a decade of experience. 
 * [Wafer](https://github.com/CTPUG/wafer)  A wafer-thin web application for running small conferences.
 * [Veyepar](https://github.com/CarlFK/veyepar) - Video Eyeball Processor and Review - Consumes the conference schedule, tweets the resulting video URLs and all the steps in between.
-* [HDMI2USB](https://hdmi2usb.tv) - Open Hardware device used to capture the presentation. (https://wiki.debian.org/Sprints/2023/DebConfVideoteam#Hardware_list for more options.)
-* [Voctomix](https://github.com/voc/voctomix) - Full-HD Software Live-Video-Mixer in python
+* [HDMI2USB](https://hdmi2usb.tv) - Open Hardware device used to capture the presentation. 
+* [Voctomix](https://github.com/voc/voctomix) - Live-Video-Mixer
 * [Voctomix-Outcasts](https://github.com/CarlFK/voctomix-outcasts) - Custom Voctomix clients 
-* [DeckLink Mini Recorder](https://www.blackmagicdesign.com/products/decklink/techspecs/W-DLK-06) closed source sdi/hdmi capture card.
+* [DeckLink Mini Recorder](https://www.blackmagicdesign.com/products/decklink/techspecs/W-DLK-06) closed source sdi/hdmi capture card. (may be replaced with smaller cheaper USB hardware.  see https://wiki.debian.org/Sprints/2023/DebConfVideoteam#Hardware_list ) 
 
 
 # What to do first
