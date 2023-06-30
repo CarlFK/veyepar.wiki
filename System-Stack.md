@@ -4,11 +4,11 @@ What is listed here is everything we use for a full multi day multi track confer
 
 # The Components
 * [Debian Conference Video Team](https://salsa.debian.org/debconf-video-team/ansible) - Ansible playbooks, documented procedures, over a decade of experience. 
-* [Wafer](https://github.com/CTPUG/wafer)  A wafer-thin web application for running small conferences.
-* [Veyepar](https://github.com/CarlFK/veyepar) - Video Eyeball Processor and Review - Consumes the conference schedule, tweets the resulting video URLs and all the steps in between.
+* [Wafer](https://github.com/CTPUG/wafer)  A wafer-thin web application for running a conference.
+* [Veyepar](https://github.com/CarlFK/veyepar) - Video Eyeball Processor and Review - Workflow management of the steps from "Consume the conference schedule" to "Toot video URLs".
 * [HDMI2USB](https://hdmi2usb.tv) - Open Hardware device used to capture the presentation. 
 * [Voctomix](https://github.com/voc/voctomix) - Live-Video-Mixer
-* [Voctomix-Outcasts](https://github.com/CarlFK/voctomix-outcasts) - Custom Voctomix clients 
+* [Voctomix-Outcasts](https://github.com/CarlFK/voctomix-outcasts) - Custom Voctomix clients (hardware ingest and sinks: streaming, local copy, cutlist log, etc.)
 * [DeckLink Mini Recorder](https://www.blackmagicdesign.com/products/decklink/techspecs/W-DLK-06) closed source sdi/hdmi capture card. (may be replaced with smaller cheaper USB hardware.  see https://wiki.debian.org/Sprints/2023/DebConfVideoteam#Hardware_list ) 
 
 
