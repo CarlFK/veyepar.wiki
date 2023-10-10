@@ -35,7 +35,7 @@ These are examples, not an exhaustive list.  If you see something that you think
 
 # For Conference Organizers 
 
-This does not block or slow down videos being released by the producers.  It helps them out by paralleling and increasing the attention each video gets as it travels though the pipeline.   Videos get released quicker and problems get addressed sooner.   It also does not interfere with a presenter's request to hold off or never release a video.
+This does not block or slow down videos being released by the producers.  It helps them out by parallelizing and increasing the attention each video gets as it travels though the pipeline.   Videos get released quicker and problems get addressed sooner.   It also does not interfere with a presenter's request to hold off or never release a video.
 
 Don't worry about a burden of responsibility. If this bit falls apart, it doesn't break anything and your video will get processed eventually, which has been working pretty good for years.   
 
