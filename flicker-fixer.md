@@ -1,0 +1,1 @@
+Capturing slides sometimes has issues, and sometimes the issue is flicker.
