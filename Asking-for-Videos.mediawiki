@@ -68,15 +68,7 @@ Things nobody likes:
 
 Being asked at the last minute to scramble for something you knew about for days or weeks. Scrambling is fine and I will pull off some amazing last minute stuff, but there better be a good reason other than "I was lazy and didn't get around to asking till just now."
 
-Unbalanced expectations. Don't be annoyed if things don't go smoothly unless you are paying for things to go smoothly. I take pride in my work and all, and will do my best to deliver top notch professional grade service, but hitting a home run every single time when there is no budget for safety nets is hard. 
-
-== Where are the videos that have been made? ==
-
-Scattered about the internet :(
-
-Some times the event hosts will create a page and add a link.  
-
-We had an index at vidoes.pumpingstationone.org but the VM got deleted and no has reconstructed it.  It is a bit of work.  Welcome to PS1.
+Unbalanced expectations. Don't be annoyed if things don't go smoothly unless you are paying for things to go smoothly. I take pride in my work and all, and will do my best to deliver top notch professional grade service, but hitting a home run every single time when there is no budget for is hard. 
 
 == How to help ==
 
@@ -96,19 +88,21 @@ We had an index at vidoes.pumpingstationone.org but the VM got deleted and no ha
 
 I encourage you to include one the following in your announcements:
 
-"""
-We are looking for a video contact person, to lesson with the video person. 
+```
+We are looking for a video contact person, to lesson with Carl the video person. 
 Responsibility include: 
-* drive the process
-* equipment at venue
-Please contact the event organizer.
-"""
+* Drive the process
+* Chase down venue details: like when can we enter and setup, what equipment is provided that can be hooked into (PA system)...
+* and more.
+See also: https://github.com/CarlFK/veyepar/wiki/Asking-for-Videos#user-content-How_to_help 
+If you are interested in helping, contact the event organizer.
+```
 
-"""
+```
 If someone is interested in having the talks at this event recorded, 
 read this https://github.com/CarlFK/veyepar/wiki/Asking-for-Videos/ and contact Carl.  
 You don't need to attend to help make this happen.
-"""
+```
 
 I would rather it be someone who is not organizing or speaking.  They have enough other things to do.
 
