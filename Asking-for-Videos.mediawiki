@@ -86,23 +86,25 @@ Unbalanced expectations. Don't be annoyed if things don't go smoothly unless you
 
 == Event Organizers ==
 
-I encourage you to include one the following in your announcements:
+I encourage you to find a dedicated video lesson, who is NOT an event organizer, to work with me. The following are two pieces of text you can use in an announcement to find this lesson: 
 
 ```
-We are looking for a video contact person, to lesson with Carl the video person. 
-Responsibility include: 
-* Drive the process
-* Chase down venue details: like when can we enter and setup, what equipment is provided that can be hooked into (PA system)...
-* and more.
-See also: https://github.com/CarlFK/veyepar/wiki/Asking-for-Videos#user-content-How_to_help 
-If you are interested in helping, contact the event organizer.
-```
+We are looking for a video contact person to lesson with Carl the video person. Responsibilities include: 
+* Drive the process, including, for each meeting, asking Carl if he is available. 
+* Chase down venue details: Like when can we enter to setup, what equipment is provided that can be hooked into (PA system), where can video equipment be unloaded, etc.
+* Figure out where to upload videos including managing and obtaining API keys.
+* Finding helpers for larger events.
+* Other video related tasks.
 
+For more details, please see: https://github.com/CarlFK/veyepar/wiki/Asking-for-Videos#user-content-How_to_help 
+
+If you are interested in helping, please contact the event organizer.
+```
 ```
 If someone is interested in having the talks at this event recorded, 
 read this https://github.com/CarlFK/veyepar/wiki/Asking-for-Videos/ and contact Carl.  
 You don't need to attend to help make this happen.
 ```
 
-I would rather it be someone who is not organizing or speaking.  They have enough other things to do.
+Again, I would rather the lesson not be someone organizing or speaking. Organizers and speakers already have too much on their plate.
 
