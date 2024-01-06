@@ -92,9 +92,8 @@ I encourage you to find a dedicated video lesson, who is NOT an event organizer,
 We are looking for a video contact person to lesson with Carl the video person. Responsibilities include: 
 * Drive the process, including, for each meeting, asking Carl if he is available. 
 * Chase down venue details: Like when can we enter to setup, what equipment is provided that can be hooked into (PA system), where can video equipment be unloaded, etc.
-* Figure out where to upload videos including managing and obtaining API keys.
-* Finding helpers for larger events.
-* Other video related tasks.
+* Figure out where to upload videos.
+* Other tasks that someone should do.  Like make a comprehensive TODO list with as little or as many details as you feel appropriate.
 
 For more details, please see: https://github.com/CarlFK/veyepar/wiki/Asking-for-Videos#user-content-How_to_help 
 
