@@ -8,12 +8,6 @@ Or you can pay me professional rates, I like money too.  <b>All of this is up fo
 
 == Summary ==
 
-We are looking for a video contact person, to lesson with the video person. 
-Responsibility include: 
-* drive the process
-* equipment at venue
-Please contact the event organizer.
-
 == Stuff you need to do ==
 
 Have the presenter email me the title and description of the video. This tells me they are OK being videoed, and gives me the title, name, and their contact info. If for some reason you can't make that happen, then you email that to me before the talk starts. Sooner is better.
@@ -102,7 +96,15 @@ We had an index at vidoes.pumpingstationone.org but the VM got deleted and no ha
 
 == Event Organizers ==
 
-I encourage you to include the following in your announcements:
+I encourage you to include one the following in your announcements:
+
+"""
+We are looking for a video contact person, to lesson with the video person. 
+Responsibility include: 
+* drive the process
+* equipment at venue
+Please contact the event organizer.
+"""
 
 """
 If someone is interested in having the talks at this event recorded, 
@@ -110,5 +112,5 @@ read this https://github.com/CarlFK/veyepar/wiki/Asking-for-Videos/ and contact 
 You don't need to attend to help make this happen.
 """
 
-I would rather it be someone who is not organizing or speaking. 
+I would rather it be someone who is not organizing or speaking.  They have enough other things to do.
 
