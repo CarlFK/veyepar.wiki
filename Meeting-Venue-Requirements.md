@@ -15,12 +15,15 @@ PA system:
 * Hand held mic - The MC needs something, and often it will be handed to people to make a 30 second announcement. 
 * Unbalanced audio input from laptop (optional) - once in a while the presenter will want to feed the audio from their laptop into the PA system.  Holding the hand held mic next to the laptop speakers is often good enough.
  
-* Front Of House table 30' from podium - This is where the recording will happen.
+For Recording: 
+ * Front Of House table 30' from podium - This is where the recording will happen.
  * big enough for 2 people with laptops
  * power to table
  * Balanced line level from PA to table 
  * Internet connection  - 1.5mbs for streaming. (optional)
+ * I (Carl of Next Day Video) will provide the equipment needed for recording.
 
-* Where can AV equipment be unloaded? 
+If I am going to deliver equipment:
+ * Where can equipment be unloaded? 
  * Loading doc hours and contact phone number.
- * Where can my jeep suv be parked during the meeting?
+ * Where can my jeep suv be parked during the meeting? "After 5pm you can leave it at the doc." is a great answer. 
