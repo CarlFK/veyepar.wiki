@@ -55,6 +55,6 @@ Presenters should ask their social network:
 
 **Who wants to review my talk video before it is released to the public?  A private screening at the cost of being responsible for watching and assessing pass/fail/critique which is easy compared to the task of preparing and delivering the presentation.**
 
-If there is a talk selection committee, a person advocating for a talks acceptance is a good candidate to be the reviewer, or to find a reviewer.  If the talk involves a subject that has some sort of community, someone from the community who was not able to attend the live event is a good candidate to be the reviewer.  Provided they are limited to just one video.
+If there is a talk selection committee, a person advocating for a talks acceptance is a good candidate to be the reviewer, or to find a reviewer.  If the talk involves a subject that has some sort of community, someone from the community who is not able to attend the live event is a good candidate to be the reviewer.  Provided they are limited to just one video.
 
 
