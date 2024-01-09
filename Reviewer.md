@@ -1,7 +1,7 @@
 #### Contents
 - [Summary](#summary)
 - [For Reviewers](#for-reviewers)
-- [For Conference Organizers](#for-conference-organizers)
+- [For Event Organizers](#for-event-organizers)
 - [For Presenters](#for-presenters)
 - [Recruiting](#recruiting)
 
@@ -33,11 +33,11 @@ If it needs fixing, it will be fixed and a new version posted.  This may take on
 These are examples, not an exhaustive list.  If you see something that you think should be fixed, then we will hold off releasing it and look into it.  We may decide it is OK, or as good as it will get and release it anyway, but this is how we catch the problems that can be fixed.
 
 
-# For Conference Organizers 
+# For Event Organizers 
 
 This does not block or slow down videos being released by the producers.  It helps them out by parallelizing and increasing the attention each video gets as it travels though the pipeline.   Videos get released quicker and problems get addressed sooner.   It also does not interfere with a presenter's request to hold off or never release a video.
 
-Don't worry about a burden of responsibility. If this bit falls apart, it doesn't break anything and your video will get processed eventually, which has been working pretty good for years.   
+Don't worry about a burden of responsibility. If this bit falls apart, it doesn't break anything and the video will get processed eventually, which has been working pretty good for years.   
 
 More fluff:  I want to emphasize that each reviewer should only be responsible for one talk.  The reviewer only has one job: to catch any mistakes that might happen to this one video.  This one video should get their complete attention.  "All the videos" is an unreasonable task as it requires discovering what the actual set of videos is, which typically has edge cases like: Opening comments, Lunch announcements, committee meeting, and that thing someone schedules at the last minute.  
 
