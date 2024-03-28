@@ -1,12 +1,14 @@
-This page serves as *an* entry point for Video Volunteer documentation.
+This page serves as *an* entry point for Video Volunteer documentation, for people who have never done it and want to know what they might be getting into.
  
-There are many entry points, depending on the event and audience.  This is not how to do video yourself.  For that,  [QuickStart](https://debconf-video-team.pages.debian.net/ansible/usb_install/usb_quick_start.html)
+There are many entry points, depending on the event and audience.  This is not how to do video yourself.  For that, https://github.com/CarlFK/veyepar/wiki/System-Stack#what-to-do-first
 
-**Summary**: The only skill needed is show up on time and pay attention.   The rest of this gives you an idea of what you will be doing once you show up.
+Job requirements: show up on time and pay attention.   The rest of this gives you an idea of what you will be doing once you show up.
 
-We try to keep things consistent, but that's hard.  Not every event is live streamed, has the same number of cameras, has the same conference staff positions, etc.   For the main annual Debian conference, here is a more specialized version of the same thing:  https://debconf-video-team.pages.debian.net/docs/volunteer_roles.html
+This page is about 10x as big as it needs to be.  Most of it you don't need to know, but should give you some comfort and confidence which is a good thing. 
 
-Note: This text was written when DVswitch was the video mixer being used.   We now use Voctomix, which is about the same.  Some day we may update this page with more than this note.  but not today.
+We try to keep things consistent across events, but that's hard.  Not every event is live streamed, has the same number of cameras, has the same conference staff positions, etc.   
+
+AV = Audio/Visual = The mics, audio mixer, speakers;  Screen/projector(s), maybe lights.  This is often a separate crew, who may not have people stationed in the talk room.  Sometimes the video crew is also responsible for AV.
 
 # Are you interested in helping produce videos?
 
@@ -46,40 +48,38 @@ orientation. You will get pointers like:
     to watch.
 
 -   If the presenter is moving all over the place, zoom out so that they
-    move back and forth in the frame. This will let the view experience
+    move back and forth in the frame. This will let the viewer experience
     the presenters characteristics, which is the point of shooting the
     video and not just audio.
 
--   if they are doing laps from one edge of the stage to the other,
-    zooming out to about 1/2 the stage, and shift (slowly) back and
-    forth between the 2 sides.
+-   Extra credit: If the presenter is doing laps from one edge of the stage to the other,
+    zooming out to about 3/4 the stage, and pan just enough to keep them in frame.
 
 -   relax. you probably are not going to destroy anything, the video producer
     operator can always cut away from your stream if it really
     a problem.
 
--   Try to spend 10 minutes practising with the equipment before the
+-   Try to spend 10 minutes practicing with the equipment before the
     event starts. Being nervous because you are not familiar with the
     system is one of the bigger problems - it doesn't take much to get
     an adequate comfort level.
 
-### DVSwitch
+### Video Mixer (Voctomix)
 
--   Watch videos and take notes of things you find annoying, talk to someone about it.
-This will help you sort out what you should try to avoid vs what does't really matter.
+-   Watch videos and take notes of things you find annoying.   
+    This will help you sort out what you should try to avoid vs what doesn't really matter.
 
--   Practice. Spend a few minutes with the test patterns, use the few
-    minutes before the talk starts to warm up.
+-   Practice. Spend a few minutes with the test patterns or blank screen and no one on stage, switch between streams and layouts.  Figure out the few things you need to click on or hotkeys. 
 
 -   Being able to see the presenter talking helps the viewer
     understand them. A good example is when the presenter is speaking in
     a language that is not the native language of the person watching.
 
--   Not being able to see the screen makes you wonder if it has changed,
+-   Not being able to see the screen makes one wonder if it has changed,
     so even if the text is too small to read, having the projector feed
     PNPed is nice.
 
-### Sound Board
+### Sound Board (generally manged by the AV crew, thus nothing the Video crew needs to worry about.)
 
 -   no clipping - the worst thing that can happen is the level is so
     high that the electronics can't handle it and the curvy sine wave
