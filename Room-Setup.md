@@ -1,19 +1,21 @@
 A. Supplied by Venue:
 1. Furniture:
-Podium and small table (front of room)
-Classroom table and 2 chairs (middle or back of room.)
+ * [ _ ] Podium and small table (front of room, where the presenter will stand and give their talk.)
+ * [ _ ] Classroom table and 2 chairs (middle or back of room.) - "Recording Desk"
 
 2. Electrical:
-power and power strip to small table
-power and power strip on classroom table
+ * [ _ ] power and power strip to small table (for presenter's laptop and recording gear: Opsis and LCD)
+ * [ _ ] power and power strip on classroom table (Recording Desk) - camera and video mixer.
 
 3. AV:
-hdmi for projector at small table
-XLR at classroom table  
+ * [ _ ] hdmi for projector at small table
+ * [ _ ] XLR at classroom table  
 
-B. Pre show setup:
+B. Stup:
 
 1. Camera and video mixer table:
+
+ * Figure out where the recording 
 
 Tripod: 
    only operate lower leg latches when uppers are latched. 
