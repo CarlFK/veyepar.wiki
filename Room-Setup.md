@@ -2,26 +2,45 @@ A. Supplied by Venue:
 1. Furniture:
  * [ _ ] Podium and small table (front of room, where the presenter will stand and give their talk.)
  * [ _ ] Classroom table and 2 chairs (middle or back of room.) - "Recording Desk"
-
+ 
 2. Electrical:
  * [ _ ] power and power strip to small table (for presenter's laptop and recording gear: Opsis and LCD)
  * [ _ ] power and power strip on classroom table (Recording Desk) - camera and video mixer.
 
 3. AV:
- * [ _ ] hdmi for projector at small table
- * [ _ ] XLR at classroom table  
+ * [ _ ] hdmi for projector at small table 
+ * [ _ ] XLR at classroom table - provides audio to record.
 
-B. Stup:
+If these things don't exit, work it out with conference crew and maybe venue.  Careful with dynamics, sometimes it is bad to shout at the venue staff. 
 
-1. Camera and video mixer table:
+B. Video recording setup:
 
- * Figure out where the recording 
+ * [ _ ] Tripod - next to the Recording Desk so you can reach it when sitting at the desk.  Don't spend more than 5 min trying to figure out the best place for it or you will go mad and run out of time.
 
-Tripod: 
-   only operate lower leg latches when uppers are latched. 
-   Unlatch lower first, latch lower last.
-   to extend legs: unlatch lower, then upper.  Pull legs out.  Latch upper, then lower. 
-  Over rear right corner of classroom table.
+About my tripods - they look nice but are a bit fragile: you can mess up the leg latches if you twist the leg when it isn't latched.  So, do this:
+ *  only operate lower leg latches when uppers are latched. 
+ *  Unlatch lower first, latch lower last.
+ *  to extend legs: unlatch lower, then upper.  Pull legs out.  Latch upper, then lower. 
+
+Camera:
+ * [ _ ]   open case when tripod is ready. Remove from case, put on tripod.  (tripod shoe should be on camera.)
+  (Don't put the Camera on a table or anything other than the tripod. If the tripod isn't ready, leave the camera in the case.  Same when breaking down: have the case open and ready before you take the camera off the tripod.)
+ * [ _ ] camera power: camera - battery clip, little wire, barrel plug, battery charger, figure 8 power cord, power strip.
+ * [ _ ] House XLR to input 1 (top) - switch on front: Line (not mic.)
+ * [ _ ] hand held mic xlr to input 2 (lower) - switch: mic.  put mic near a loud speaker. 
+ * [ _ ] back of camera, behind rubber flap: hdmi to hdmi Black Magic card in video mixer pc
+ * [ _ ] secure cables to pan handles with velcro 
+ 
+ camera audio settings - side of body behind lcd flap
+ * [ _ ] Ch1 Select: Input 1 - (house audio) - (Left)
+ * [ _ ] Ch2 Select: Input 2 - (back up mic on stand by loud speaker) (Right)
+ * [ _ ] both gain to 8 
+ * [ _ ] plug in head phones to camera (back of camera, behind flap, next to hdmi)
+  
+turn on camera, 
+
+ * [ _ ] 
+
 
 Extra cables go on floor under tripod. 
 
@@ -29,21 +48,6 @@ Put desktop video mixer pc on floor near tripod, on side, air vents up.
   Extension cord from wall or whatever to power strip.
   Mouse keyboard on table, plug in usb.
 
-Camera:
-  open case when tripod is ready. Remove from case, put on tripod. 
-  (Camera should be in the case or on the tripod. don’t put the camera on a table.)
-  power to power strip.
-  XLR to input 1
-  hdmi to bm card in video mixer pc
-  secure cables to pan handles with velcro 
-  camera audio: 
-    L is input 1 (xlr)
-    R is mic
-    both gain to 8 
-  plug in head phones to camera 
-  
-turn on camera, 
-do sound check #1,  L is working.
 
 LCD monitor for mixer:
   un box, 
