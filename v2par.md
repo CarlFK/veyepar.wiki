@@ -11,7 +11,7 @@ Implementation:
 It is a combination physical box and poofy cloud service.
 
 Box 
- * All in One. only cables needed is HDMI in/out. Maybe battery operated
+ * All in One. only external cables needed is HDMI in/out. everything else remains plugged in.  Maybe battery operated.
  * SBC - pi4? - usb 3, gig Ethernet. analog audio out (for ear buds)   
  * Storage: usb 3 thumb drive or SSD. 
  * hdmi capture $50-$100 commodity capture.  hdmi loop out, analog audio in (additional features sure.)
@@ -44,9 +44,16 @@ Things put aside from the current workflow to be added back in later:
  * streaming (no onsite internet needed)
  * review (look at what gets posted to youtube, redo if needed.)
  * custom title slide - default title template SVG can be replaced. 
+ * low bitrate for player scrubbing to find start/end.
 
 Implementation details:
- * create a framework/platform that can accommodate all the features we want (above and beyond)
+ * framework/platform that can accommodate all the features we want (above and beyond)
+ * VU meter on the monitor 
+ * box can be used with current DebCof setup (different software config): hdmi capture, multiple audio sources, additional camera source.  
+ 
+web/mobile app UI. 
+ * start/end cut button 
+ * change mix composition 
 
-
+ 
 
