@@ -1,6 +1,6 @@
 When the time comes for a big rewrite... 
 
-Goals: 
+MVP Goals: 
  * A service random people can use by signing up for an account.
  * Optimize for getting the most videos online.  
  * Make it easy to get something online, even if the quality is poor.
