@@ -45,4 +45,8 @@ Things put aside from the current workflow to be added back in later:
  * review (look at what gets posted to youtube, redo if needed.)
  * custom title slide - default title template SVG can be replaced. 
 
+Implementation details:
+ * create a framework/platform that can accommodate all the features we want (above and beyond)
+
+
 
