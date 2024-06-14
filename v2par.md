@@ -1,12 +1,11 @@
 When the time comes for a big rewrite... 
 
-MVP Goals: 
+Goals: 
  * A service random people can use by signing up for an account.
  * Optimize for getting the most videos online.  
  * Make it easy to get something online, even if the quality is poor.
  * Make it easy to improve quality of both audio/video and metadata (title/description) 
-
-
+ 
 Implementation: 
 
 It is a combination physical box and poofy cloud service.
