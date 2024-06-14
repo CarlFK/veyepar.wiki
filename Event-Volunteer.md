@@ -1,6 +1,6 @@
 This page serves as *an* entry point for Video Volunteer documentation, for people who have never done it and want to know what they might be getting into.
  
-There are many entry points, depending on the event and audience.  This is not how to do video yourself.  For that, https://github.com/CarlFK/veyepar/wiki/System-Stack#what-to-do-first
+There are many entry points, depending on the event and audience.  This is not how to do video yourself.  For that, [[System-Stack#what-to-do-first]]
 
 Job requirements: show up on time and pay attention.   The rest of this gives you an idea of what you will be doing once you show up.
 
@@ -78,6 +78,8 @@ orientation. You will get pointers like:
 -   Not being able to see the screen makes one wonder if it has changed,
     so even if the text is too small to read, having the projector feed
     PNPed is nice.
+
+-  More details: [[Volunteer:-Video-mixer]]
 
 ### Sound Board (generally manged by the AV crew, thus nothing the Video crew needs to worry about.)
 
