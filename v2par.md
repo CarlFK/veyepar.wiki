@@ -55,5 +55,8 @@ web/mobile app UI.
  * start/end cut button 
  * change mix composition 
 
+# misc
+ * camera, screen, mic, box - all should have tripod mount hole.  Top of box has tripod shoe.  easy to add in a Pan/Tilt to aim the camera.
+ 
  
 
