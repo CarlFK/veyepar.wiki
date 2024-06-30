@@ -50,6 +50,7 @@ Implementation details:
  * framework/platform that can accommodate all the features we want (above and beyond)
  * VU meter on the monitor 
  * box can be used with current DebCof setup (different software config): hdmi capture, multiple audio sources, additional camera source.  
+ * HDMI EDID - force 1080xyz
  
 web/mobile app UI. 
  * start/end cut button 
@@ -57,6 +58,6 @@ web/mobile app UI.
 
 # misc
  * camera, screen, mic, box - all should have tripod mount hole.  Top of box has tripod shoe.  easy to add in a Pan/Tilt to aim the camera.
- 
+ * dynamic workflow - order of steps defined in data.
  
 
