@@ -12,29 +12,30 @@ What is listed here is everything we use for a full multi day multi track confer
 * [DeckLink Mini Recorder](https://www.blackmagicdesign.com/products/decklink/techspecs/W-DLK-06) closed source sdi/hdmi capture card. (may be replaced with smaller cheaper USB hardware.  see https://wiki.debian.org/Sprints/2023/DebConfVideoteam#Hardware_list ) 
 
 
-# What to do first
+# What to do First
 Today the place to start is here:
 https://debconf-video-team.pages.debian.net/ansible/usb_install/usb_quick_start.html
 It should take about 20-30 minutes to do what that one page describes: make the usb stick, make the machine, see the test patterns.  
 
-After that, the next steps depends on your goals.  
+After you have test patterns, the next steps depends on your goals.  
 
 The state of things and how you should engage them:
 
 Stable released packages deployed by Ansible is what you should try to use first.   That will get you functional sooner than using trunk and be easier to get help with.  Once you have a working setup, then it will be great if you try out trunk.   I personally use trunk in production for small events that can tolerate a bit of disruption, although we keep trunk pretty stable too.
 
+You can install all the things on your personal box, which is fine but beyond the scope of this page. 
+
 # What to do Next
 
-Hook up a camera: https://debconf-video-team.pages.debian.net/ansible/simple_setup/voctomix.html
-Expect to spend 2 hours the first time.
+Replace the first test pattern source with a camera: https://debconf-video-team.pages.debian.net/ansible/simple_setup/voctomix.html
+
+Expect to spend 2 hours the first time.  Once you have done it once, you will find it is pretty easy.
 
 This is where hardware details become important.   A camera with a usb connector may not be a UVC video over usb device.  If it is, it may not use the default compression/colorspace/fps/etc and the process that consumes that data may not auto detect it correctly. (Avoid relying on auto detect, it may someday detect the wrong thing.)
 
-Try making a video of a talk at a local user group.   The smaller the better as you will likely be a bit disruptive as you figure things out, like where to put the tripod.   Which is fine, we were all rookies first.
+Try making a video of a talk at a local user group.   The smaller the better as you will likely be a bit disruptive as you figure things out, like where to put the tripod.   Which is fine, we were all rookies first.  
 
-Chat with us: #TimVideos on libre.chat 
-(If you don't know what IRC is.. Start Here: https://wiki.pumpingstationone.org/IRC#Matrix
-PS1 because I have that page handy and no one has made one for TimVideos.)
+Chat with us: #TimVideos on libre.chat or #debconf-video on oftc which is bridged to Matrix: https://app.element.io/#/room/#_oftc_#debconf-video:matrix.org
 
 # How to do Next
 
@@ -42,7 +43,7 @@ The usb_quick_start is great for getting something working, but it isn't great f
 Here are some steps to get you the 'same thing' hacker version:
 
 Fork https://salsa.debian.org/debconf-video-team/ansible, 
-now using my fork as an example:
+using my fork as an example:
 ```
 git clone https://salsa.debian.org/carlfk-guest/ansible
 cd ansible
@@ -58,6 +59,11 @@ Things to edit:
  * syslinux.cfg on the usb stick (like url=foo:8007) 
  * roles/pxe/tftp-server/files/d-i/preseed_local_debian.cfg - answers to installer prompts: password, disk, timezone
  * roles/pxe/tftp-server/files/scripts/late_command.cfg - what git repo/branch that hold your playbooks and inventory.
+
+Alternatively, use the debconf-video-team installer/preseed, then hook the late_command.sh to use your ansible.
+This is very flexible, which means it is very fiddly.  Here is my fiddle:
+https://github.com/CarlFK/video-stack-bin-chicken/tree/master/scripts/setup/lc2
+
 
 # Test if a device works with Voctomix
 For production you should edit the above Ansible inventory and setup the parameters needed for the equipment you will be using. aka your inventory :p   But that is tricky if it is new and unfamiliar stuff, so here is how to swap out a test source for the real deal.  
