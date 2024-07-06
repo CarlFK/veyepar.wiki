@@ -11,7 +11,7 @@ A. Supplied by Venue:
  * [ _ ] hdmi for projector at small table 
  * [ _ ] XLR at classroom table - provides audio to record.
 
-If these things don't exit, work it out with conference crew and maybe venue.  Careful with dynamics, sometimes it is bad to shout at the venue staff. 
+If these things don't exit, work it out with conference crew and maybe venue.  Careful not to ask for things the conference will be billed for.
 
 B. Video recording setup:
 
