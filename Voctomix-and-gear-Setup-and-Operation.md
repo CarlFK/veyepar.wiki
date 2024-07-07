@@ -10,3 +10,12 @@
 1. on a work box (my laptop) dl/burn RaspiOS-lite image, set user/pw and ssh keys: https://github.com/CarlFK/video-stack-bin-chicken/tree/master/scripts/setup/sbc/rpi  (or maybe we just image the SD that worked for NorthBay Python last week and go with that.  yes, that.)
 1. Presenter test station: a small laptop on top of an Opsis (no pi) that the presenter should try out before their talk.   It shows what the Opsis is receiving from the presenter's laptop. If they can't get it to work here, they won't be able to in a talk room either.   laptop is setup with https://salsa.debian.org/debconf-video-team/ansible/-/tree/master/roles/test-station 
 
+
+* [ _ ] Copy video files to usb disk:
+* [ _ ] Plug in disk
+* [ _ ] pmount /dev/disk/by-label/xfer xfer
+* [ _ ] videoteam-copy-recordings.sh (vide TAB c Tab sh - should Tab complete the command.)
+* [ _ ] expect it to take 5 min or so for a few hours of content.
+* [ _ ] pumount xfer
+* [ _ ] Unplug and off to next machine.  
+* [ _ ] or use lots of disks, each room has its own subdir name, so it doesn't really matter what disk(s) are used to transfer as long as the dir structure is not lost.
