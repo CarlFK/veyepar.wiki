@@ -16,10 +16,23 @@
 Use the transfer disk when there are breaks and at the of the day.
 
 * [ _ ] Copy video files to usb disk:
-* [ _ ] Plug in disk
+* [ _ ] Plug in disk to blue usb3 port on the back of the box.
 * [ _ ] pmount /dev/disk/by-label/xfer xfer
 * [ _ ] videoteam-copy-recordings.sh (vide TAB c Tab sh - should Tab complete the command.)
-* [ _ ] expect it to take 5 min or so for a few hours of content.
+* [ _ ] expect it to take 5 min or so for a few hours of content.  
 * [ _ ] pumount xfer
 * [ _ ] Unplug and off to next machine.  
-* [ _ ] or use lots of disks, each room has its own subdir name, so it doesn't really matter what disk(s) are used to transfer as long as the dir structure is not lost.
+* [ _ ] do a 2nd disk if you feel compelled. It is making a copy, the mixer boxes have 128gigs, they will use 30 so they are not going to run out of space.
+* [ _ ] Maybe there will be a process for transferring them to the gator road case box.
+* [ _ ] Get the files to my Val1 box at PS1.  Either plug the disk in Monday or Tues, or if the hotel has surprisingly good network, rsync the 120gig of files to PS1.  (yes 120gig.  yes they could be smaller, but not this time. )
+
+
+## End of day
+* [ _ ] Ctrl-Alt-T to open a terminal 
+* [ _ ] `stop-all-the-things` - this shuts down the mixer which stops saving video to disk.
+* [ _ ] ssh pi@192.168.1.51 - pw x - `sudo poweroff`
+* [ _ ] and then the mixer box: `sudo poweroff` (or use the menu, or hit the power button, all should be fine.)
+
+
+
+ 
