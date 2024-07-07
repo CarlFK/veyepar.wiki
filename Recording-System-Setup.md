@@ -17,18 +17,18 @@ Note: Technically Voctomix is just the mixer process - everything else is a 3rd 
 
 ### Opsis grabber boxes.  
 
-1. Opsis boxes have a RPi4 to bridge the Opsis FPGA Hdmi2usb.tv board to a network (a single cable running to the mixer box) To make things easy to remember: The RPi's IP is the mixer's IP+1.  so for mixer 192.168.1.50 the RPi gets assigned  192.168.1.51.  This is also setup in ansible-inventory, hostnames: Opsis 1, 5, ?, 7
-1. on a work box (my laptop) dl/burn RaspiOS-lite image, set user/pw and ssh keys: https://github.com/CarlFK/video-stack-bin-chicken/tree/master/scripts/setup/sbc/rpi  (or maybe we just image the SD that worked for NorthBay Python last week and go with that.  yes, that.)
+1. Opsis boxes have a RPi4 to bridge the Opsis FPGA Hdmi2usb.tv board to a network (a single cable running to the mixer box) To make things easy to remember: The RPi's IP is the mixer's IP+1.  so for mixer 192.168.1.50 the RPi gets assigned  192.168.1.51.  This is also setup in ansible-inventory, hostnames: opsis1, opsis5, opsis?, opsis7
+1. on a work box (my laptop) dl/burn RaspiOS-lite image to SD card, mount it and set user/pw and ssh keys.  Scripts I use to dl/burn/tweek: https://github.com/CarlFK/video-stack-bin-chicken/tree/master/scripts/setup/sbc/rpi  (or maybe we just image the SD that worked for NorthBay Python last week and go with that.  yes, that.)
 
 ### Presenter test station.  
 
-This is not part of the recording system, but it uses parts of it: an Opsis and ansible playbook.
+This is not part of the recording system, but it uses parts of it: an Opsis (No SBC) and ansible playbook.
 
-1. Presenter test station: a small laptop on top of an Opsis (no pi) that the presenter should try out before their talk.   It shows what the Opsis is receiving from the presenter's laptop. If they can't get it to work here, they won't be able to in a talk room either.   laptop is setup with https://salsa.debian.org/debconf-video-team/ansible/-/tree/master/roles/test-station 
+1. Presenter test station: an Opsis (no pi) and a laptop to display what the Opsis is sending over USB.  The presenter should hook up and verify this works before their talk.   It shows what the Opsis is receiving from the presenter's laptop. If they can't get it to work here, they won't be able to in a talk room either.   laptop is setup with https://salsa.debian.org/debconf-video-team/ansible/-/tree/master/roles/test-station 
 
 ### Transfer Disk
 
-A USB disk to copy the video files to for both a backup and later to copy to veyepar box to produce and upload the final videos.  The files stay on the Voctomix boxs which get packed away for months, which are really the backup in case the transfer disk and veyepar system explode.   
+A USB disk to copy the video files to for both a backup and later to copy to Veyepar box which will produce and upload the final videos.  The files stay on the Voctomix boxs which get packed away for months, which are really the backup in case the transfer disk and Veyepar system explode.   
 
 * [ _ ] Set up the transfer disk (needs a disk label and some dirs): https://github.com/CarlFK/video-stack-bin-chicken/tree/master/scripts/setup/xfer
 
