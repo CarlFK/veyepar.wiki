@@ -42,33 +42,37 @@ Camera:
  * [ _ ] turn on camera, don't bother setting date/time.
  * [ _ ] clap - you should see the lower VU meter, if you clap loud enough, it should get into the red. 
  * [ _ ] If house audio is live, have them say hello to you over the PA system.  "Hello James!"
+
+
+
+Extra cable (network, xlr, power) coil on floor under tripod.  Tripod legs make a nice "stay away" zone.
+
+ * [ _ ] Put desktop video mixer pc on floor near tripod, on side, air vents up.
+ * [ _ ] Extension cord from wall or whatever to power strip.
+ * [ _ ] Mouse keyboard on table, plug in usb.
+ * [ _ ] 
  * [ _ ] 
 
-
-Extra cables go on floor under tripod. 
-
-Put desktop video mixer pc on floor near tripod, on side, air vents up.
-  Extension cord from wall or whatever to power strip.
-  Mouse keyboard on table, plug in usb.
-
-
 LCD monitor for mixer:
-  un box, 
-  assemble stand
-  put foam back in box
-  power to power strip
-  hdmi to video mixer PC
-  move headphones from camera to pc
+
+ * [ _ ] un box, 
+ * [ _ ] assemble stand
+ * [ _ ] put foam back in box
+ * [ _ ] power to power strip
+ * [ _ ] hdmi to video mixer PC video out (or any video out to monitor, HDMI is not important. VGA to be retro.)
+
+ * [ _ ] move headphones from camera to pc (maybe. not tested lately)
 
 Power on video mixer pc
-  when booted, click Lucky Cat to launch Voctomix gui
+
+ * [ _ ] when booted, click Lucky Cat to launch Voctomix gui.  (sometimes lucky cat not so lucky and doesn't appear.  Ctrl-Alt-T to open a terminal, run `voctogui` and carry on.
 
 Sound check #2 
- left is working
-levels are orange or a little red – hitting the top is bad.
+ * [ _ ] left (Channel 1) is working: levels are very low (nothing or green) when silent. When someone is talking:  orange or a little red – lots of red is fine, except hitting the top is really bad (clipping, makes annoying click pop noise that is very distracting. So less red just to be safe.  If there is lots of green or anything when it should be silent, this is likely a problem: there is likely hum, buz or something bad.  Turning it down is not the right solution. Find the noise and fix it.
 
-50’ Ethernet cable from video mixer pc rj-45 to front of room.
+ * [ _ ] right (Channel 2) is working: levels are orange or a little red – lots of red is fine, except hitting the top is really bad (clipping, makes annoying click pop noise that is very distracting. So less red just to be safe.
 
+ * [ _ ] 50’ or 100' Ethernet cable from video mixer pc rj-45 to front of room.  excess cable stays in the back, there generally isn't much room up front.  
 
 2. Podium hdmi2usb capture:
 
@@ -76,31 +80,29 @@ Extension cord from wall to power strip, power strip on small table near podium.
 
 Unbox hdmi2usb Opsis box.
  
-  the 4 hdmi port names/locations:  output 0, output 1, input 0, input 1, USB (and then 2 Display Ports that are not enabled)
-  note: on power up, output 1 will send a test pattern.  Use this to verify projector the Opsis can make the Projector display something.  If this step fails, hooking up a laptop will not help.  The Opsis constructs a 720p DVI video signal to send to both Output 0 and 1.  If the projector has a problem with that signal, add an HDMI scaler to convert 720p to 1080i or p or whatever the projector is happy with.  
+ * [ _ ]  the 4 hdmi port names/locations:  output 0, output 1, input 0, input 1, USB (and then 2 Display Ports that are not enabled)
+ * [ _ ]  note: on power up, output 1 will send a test pattern.  Use this to verify projector the Opsis can make the Projector display something.  If this step fails, hooking up a laptop will not help.  The Opsis constructs a 720p DVI video signal to send to both Output 0 and 1.  If the projector has a problem with that signal, add an HDMI scaler to convert 720p to 1080i or p or whatever the projector is happy with.  
 
-  note: input0 and 1 – cable end to use here is marked “TV” or "Display", the other end (somewhere else) labelled "source" 
+ * [ _ ]  note: input0 and 1 – cable end to use here is marked “TV” or "Display", the other end (somewhere else) labelled "source" 
 
-note: due to a design flaw, normal cables only work about 1/2 the time, so don't bother.  The directional cables work around the design flaw.  Something about not needing signal conditioning if the cable is short, turned out to be a bad idea.
+ * [ _ ]  note: due to a design flaw, normal cables only work about 1/2 the time, so don't bother.  The directional cables work around the design flaw.  Something about not needing signal conditioning if the cable is short, turned out to be a bad idea.
 
 plug cables into ports:
   
-    output 0 (far side) to venue projector cable 
-    output 1 (next to 0) short hdmi  - to confidence monitor 
+ * [ _ ]    output 0 (far side) to venue projector cable 
+ * [ _ ]    output 1 (next to 0) short hdmi  - to confidence monitor 
 
-Use “magic cable”  (thin, ends labelled “source” and “TV”)
-plug end labelled “TV” into input 1, other end (source) lay on podium for presenter's laptop.
+ * [ _ ] Use “magic cable”  (thin, ends labelled “source” and “TV”)
+ * [ _ ] plug end labelled “TV” into input 1, other end (source) lay on podium for presenter's laptop.
 
-Ethernet cable to SBC (single board computer) rjj-45 port 
+Ethernet cable to SBC (single board computer - likely RasPi4) rjj-45 port 
 (the other end should be plugged into video mixer in back of room)
-  test pattern on LCD should go away, replaced with black (or purple?)
+  test pattern on LCD should go away, replaced with red/purple.
 
-mount hdmi2usb box on back of confidence monitor vesa mounts. 
+* [ _ ] Plug in presenter's laptop
+* [ _ ] confirm presenter's laptop output on:
+* [ _ ] confidence monitor
+* [ _ ] projector screen
+* [ _ ] Gabber feed on video miser (voctogui) screen
 
-Plug in presenter's laptop
-   confirm presenter's laptop output on:
-     1 confidence monitor
-     1 projector screen
-     1 Gabber feed on video miser (voctogui) screen
-
-secure Ethernet and other cables (tape where needed)
+* [ _ ] Secure Ethernet and other cables (tape where needed)
