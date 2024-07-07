@@ -8,3 +8,5 @@ Mostly for the crew, mostly for the crew doing the on site setup.
  * [[ Venue Setup ]] - Furniture and Tech supplied by the Venue.
  * [[ Recording Gear Deployment ]] - Recording gear deployed by video crew on Friday.
 
+ * [[ Run Sheets ]] - Print and deploy to clipboards, one for each room.
+
