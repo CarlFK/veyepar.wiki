@@ -2,11 +2,21 @@ This is the starting page for all things PyOhio.
 
 Mostly for the crew, mostly for the crew doing the on site setup.
 
+## Overview 
+ * [[Event Volunteer]] - Another Start Here, which references [[System-Stack#what-to-do-first]]
+
+## Preparation 
  * [[ Recording System Setup ]] - Voctomix, HDMI grabber and the hardware they run on.
  * [[ Veyepar Setup ]] - Veyepar workflow management, permanently lives on a server at PS1.
 
+## Day Before 
  * [[ Venue Setup ]] - Furniture and Tech supplied by the Venue.
  * [[ Recording Gear Deployment ]] - Recording gear deployed by video crew on Friday.
 
+## Show Time
  * [[ Run Sheets ]] - Print and deploy to clipboards, one for each room.
+
+## Post show (The Next Day)
+ * [Veyepar Video Production](https://github.com/CarlFK/veyepar?tab=readme-ov-file) - (Don't bother, too convoluted.) 
+ * [[Reviewer]] - Crowd Sourcing the QA.
 
