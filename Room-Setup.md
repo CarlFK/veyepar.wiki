@@ -18,27 +18,30 @@ B. Video recording setup:
  * [ _ ] Tripod - next to the Recording Desk so you can reach it when sitting at the desk.  Don't spend more than 5 min trying to figure out the best place for it or you will go mad and run out of time.
 
 About my tripods - they look nice but are a bit fragile: you can mess up the leg latches if you twist the leg when it isn't latched.  So, do this:
- *  only operate lower leg latches when uppers are latched. 
+ *  only operate lower leg latches when uppers are latched. If the upper is unlatched and you operate the lower, the upper leg that should be firm is loose and can twist inside the upper latch and get jammed requiring the latch to be somewhat dissembled.  
  *  Unlatch lower first, latch lower last.
  *  to extend legs: unlatch lower, then upper.  Pull legs out.  Latch upper, then lower. 
 
 Camera:
  * [ _ ]   open case when tripod is ready. Remove from case, put on tripod.  (tripod shoe should be on camera.)
   (Don't put the Camera on a table or anything other than the tripod. If the tripod isn't ready, leave the camera in the case.  Same when breaking down: have the case open and ready before you take the camera off the tripod.)
- * [ _ ] camera power: camera - battery clip, little wire, barrel plug, battery charger, figure 8 power cord, power strip.
- * [ _ ] House XLR to input 1 (top) - switch on front: Line (not mic.)
- * [ _ ] hand held mic xlr to input 2 (lower) - switch: mic.  put mic near a loud speaker. 
- * [ _ ] back of camera, behind rubber flap: hdmi to hdmi Black Magic card in video mixer pc
- * [ _ ] secure cables to pan handles with velcro 
+
+ * [ _ ] House XLR to input 1 (top) - switch on front: Line (not mic.) 
+ * [ _ ] Or, if House XLR is broken: hand held mic xlr to input 1 - switch: mic.  put mic near a loud speaker and pray.
+ * [ _ ] Behind view finder display flap: CH1 SELECT: Input 1 (middle) CH2: Internal (top) (this uses camera mic for input 2. poor quality, but dependable.)  * [ _ ] back of camera, behind rubber flap: hdmi to hdmi Black Magic card in video mixer pc (if using a thin magic cable, camera is source, black magic card is "display."  (aka sink.)  
+ * [ _ ] camera power: camera - battery clip, little wire, barrel plug, battery charger, figure 8 power cord, power strip.   
+ * [ _ ] secure HDMI and audio cables to hand strap with velcro. 
  
  camera audio settings - side of body behind lcd flap
  * [ _ ] Ch1 Select: Input 1 - (house audio) - (Left)
  * [ _ ] Ch2 Select: Input 2 - (back up mic on stand by loud speaker) (Right)
- * [ _ ] both gain to 8 
+ * [ _ ] Input 1/2 Mic power: off/off (phantom power, not needed.)
+ * [ _ ] both gain to 8 (little thumb wheels behind clear plastic, near bottom edge.) 
  * [ _ ] plug in head phones to camera (back of camera, behind flap, next to hdmi)
   
-turn on camera, 
-
+ * [ _ ] turn on camera, don't bother setting date/time.
+ * [ _ ] clap - you should see the lower VU meter, if you clap loud enough, it should get into the red. 
+ * [ _ ] If house audio is live, have them say hello to you over the PA system.  "Hello James!"
  * [ _ ] 
 
 
@@ -69,15 +72,16 @@ levels are orange or a little red – hitting the top is bad.
 
 2. Podium hdmi2usb capture:
 
-extension cord from wall to power strip
-power strip on small table near podium.
+Extension cord from wall to power strip, power strip on small table near podium.
 
-unbox and assemble lcd confidence monitor, Styrofoam back in box.
+Unbox hdmi2usb Opsis box.
+ 
+  the 4 hdmi port names/locations:  output 0, output 1, input 0, input 1, USB (and then 2 Display Ports that are not enabled)
+  note: on power up, output 1 will send a test pattern.  Use this to verify projector the Opsis can make the Projector display something.  If this step fails, hooking up a laptop will not help.  The Opsis constructs a 720p DVI video signal to send to both Output 0 and 1.  If the projector has a problem with that signal, add an HDMI scaler to convert 720p to 1080i or p or whatever the projector is happy with.  
 
-Unbox hdmi2usb box, 
-  the 4 hdmi port names/locations:  output 0, output 1, input 0, input 1,  usb
-  note: on power up, output 1 will send a test pattern
-  note: input0 and 1 – cable end to use here is marked “TV”, the other end (somewhere else) labelled "source" 
+  note: input0 and 1 – cable end to use here is marked “TV” or "Display", the other end (somewhere else) labelled "source" 
+
+note: due to a design flaw, normal cables only work about 1/2 the time, so don't bother.  The directional cables work around the design flaw.  Something about not needing signal conditioning if the cable is short, turned out to be a bad idea.
 
 plug cables into ports:
   
