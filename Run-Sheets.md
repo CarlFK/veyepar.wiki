@@ -2,7 +2,7 @@ This is one of the key features that enables getting the videos processed quickl
 
 https://veyepar.nextdayvideo.com/main/recording_sheets.pdf/485/pyohio_2024_recording_sheets.pdf
 
-Sometime before the event, print that and attack each room's pages to that room's clipboard.  
+Sometime before the event, print that and attack each room's pages to that room's clipboard.  The day before is best so they have the accurate data (conference schedule often changes at the last minute.) but having the printouts a few days early is much better than not at all due to not having access to a printer.  If the conference staff expects to have a printer, ask nicely if they will print a few pages.
 
 Collect the pages as the show progresses, make sure you have all pages at the end of the show.
 
