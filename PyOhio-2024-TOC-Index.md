@@ -16,6 +16,7 @@ Mostly for the crew, mostly for the crew doing the on site setup.
 
 ## Show Time
  * [[ Voctomix Recording Operation ]] - What the operators do during the show: Record the Talks!
+ * [[ Volunteer:-Video-mixer ]] - more details. These 2 pages should be combined into one.
 
 ## Post show (The Next Day)
  * [Veyepar Video Production](https://github.com/CarlFK/veyepar?tab=readme-ov-file) - (Don't bother, too convoluted.) 
