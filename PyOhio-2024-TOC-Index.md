@@ -12,9 +12,9 @@ Mostly for the crew, mostly for the crew doing the on site setup.
 ## Day Before 
  * [[ Venue Setup ]] - Furniture and Tech supplied by the Venue.
  * [[ Recording Gear Deployment ]] - Recording gear deployed by video crew on Friday.
+ * [[ Run Sheets ]] - Print and deploy to clipboards, one for each room.
 
 ## Show Time
- * [[ Run Sheets ]] - Print and deploy to clipboards, one for each room.
  * [[ Voctomix Recording Operation ]] - What the operators do during the show: Record the Talks!
 
 ## Post show (The Next Day)
