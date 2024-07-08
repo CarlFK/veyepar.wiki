@@ -15,6 +15,7 @@ Mostly for the crew, mostly for the crew doing the on site setup.
 
 ## Show Time
  * [[ Run Sheets ]] - Print and deploy to clipboards, one for each room.
+ * [[ Voctomix Recording Operation ]] - What the operators do during the show: Record the Talks!
 
 ## Post show (The Next Day)
  * [Veyepar Video Production](https://github.com/CarlFK/veyepar?tab=readme-ov-file) - (Don't bother, too convoluted.) 
