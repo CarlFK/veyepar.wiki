@@ -3,28 +3,42 @@
  * [ _ ] Tripod - next to the Recording Desk so you can reach it when sitting at the desk.  Don't spend more than 5 min trying to figure out the best place for it or you will go mad and run out of time.
 
 About my tripods - they look nice but are a bit fragile: you can mess up the leg latches if you twist the leg when it isn't latched.  So, do this:
- *  only operate lower leg latches when uppers are latched. If the upper is unlatched and you operate the lower, the upper leg that should be firm is loose and can twist inside the upper latch and get jammed requiring the latch to be somewhat dissembled.  
- *  Unlatch lower first, latch lower last.
+ *  only operate lower leg latch when upper is latched. If the upper is unlatched and you operate the lower, the upper leg that should be firm is loose and the tube can twist inside the upper latch and get jammed requiring the latch to be  dissembled to get it un stuck.  If this happens, there is an Allan wrench in the tripod bag.  
  *  to extend legs: unlatch lower, then upper.  Pull legs out.  Latch upper, then lower. 
 
-Camera:
- * [ _ ]   open case when tripod is ready. Remove from case, put on tripod.  (tripod shoe should be on camera.)
-  (Don't put the Camera on a table or anything other than the tripod. If the tripod isn't ready, leave the camera in the case.  Same when breaking down: have the case open and ready before you take the camera off the tripod.)
+Camera:  https://pro-av.panasonic.net/manual/pdf/AG-HMC150P(VQT1V33-3)_E.pdf  
 
- * [ _ ] House XLR to input 1 (top) - switch on front: Line (not mic.) 
- * [ _ ] Or, if House XLR is broken: hand held mic xlr to input 1 - switch: mic.  put mic near a loud speaker and pray.
- * [ _ ] back of camera, behind rubber flap: hdmi to hdmi Black Magic card in video mixer pc (if using a thin magic cable, camera is source, black magic card is "display."  (aka sink.)  
- * [ _ ] camera power: camera - battery clip, little wire, barrel plug, battery charger, figure 8 power cord, power strip.   
- * [ _ ] secure HDMI and audio cables to hand strap with velcro. 
+ * [ _ ]   open camera case when tripod is ready. Remove from case, put on tripod.  (tripod shoe stays on the camera.)
+  (Don't put the Camera on a table or anything other than the tripod. If the tripod isn't ready, leave the camera in the case.  Same when breaking down: have the case open and ready before you take the camera off the tripod.)
+ * [ _ ] House XLR to input 1 (top) - Input 1 switch on front: Line (not mic.) 
+ * [ _ ] Or, if House XLR is broken: hand held mic XLR to input 1 - switch: mic.  put mic near a loud speaker and pray.    
+ * [ _ ] Input 2 not used, so switch doesn't matter.
+![image](https://github.com/CarlFK/veyepar/assets/23225/1d276695-88e2-4f7e-9987-5980533f9729)
+
+ * [ _ ] back of camera, behind rubber flap: (#12 in image) camera HDMI out to HDMI Black Magic card in video mixer pc (if using a thin magic cable, camera is "source", black magic card is "display" aka "sink".
+
+![image](https://github.com/CarlFK/veyepar/assets/23225/aa798348-1860-475b-b35c-5f3659a15ac2)
+
+
+ * [ _ ] camera power chain of stuff: camera, battery clip, little wire, barrel plug, battery charger, figure 8 power cord, power strip.   
+![image](https://github.com/CarlFK/veyepar/assets/23225/0a5d3840-db4d-4c5a-a406-38aa4471fca5)
+
+
+ * [ _ ] secure HDMI and XLR to camera hand strap with the wire's Velcro. 
  
- camera audio settings - side of body behind lcd flap
+ camera audio settings - side of body behind LCD flap
  * [ _ ] Ch1 Select: Input 1 - (house audio) - (Left)
  * [ _ ] Ch2 Select: Internal - (Right) (this uses camera mic for input 2. poor quality, but dependable.)  
  * [ _ ] Input 1/2 Mic power: off/off (phantom power, not needed.)
+p48 of manual: (Ch2 shows Input 2, set it to Inter)
+![image](https://github.com/CarlFK/veyepar/assets/23225/14a78e16-8c6a-441a-98bb-903a85a8b12c)
+
  * [ _ ] both gain to 8 (little thumb wheels behind clear plastic, near bottom edge.) turn up to 10 if house sound is week. 
- * [ _ ] plug in head phones to camera (back of camera, behind flap, next to hdmi)
+![image](https://github.com/CarlFK/veyepar/assets/23225/6bbe0d45-bafc-4df4-ba38-7589654527e5)
+
+ * [ _ ] plug in head phones to camera (back of camera, behind flap, next to hdmi, #15 above)
   
- * [ _ ] turn on camera, don't bother setting date/time.
+ * [ _ ] turn on camera, (push don't bother setting date/time.
  * [ _ ] clap - you should see the lower VU meter, if you clap loud enough, it should get into the red. 
  * [ _ ] If house audio is live, have them say hello to you over the PA system.  "Hello James!"
 
