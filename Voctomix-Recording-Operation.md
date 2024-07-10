@@ -12,7 +12,7 @@ The boxes and everything is in place and tested.   Hopefully the night before an
 * [ _ ] keep the camera pointed at the presenter, decide what makes a good mix (Camera/Grabber/PnP)  
 * [ _ ] click Cut when talks seem to be starting and ending.
 * [ _ ] Write the HH:MM:SS of the cut that seems best.  (generally the last one, and once you get good the only one.)
-* [ _ ] keep and eye and ear on the audio.  Ideally keep the headphones on, you will notice problems sooner this way.
+* [ _ ] keep an eye and ear on the audio.  Ideally keep the headphones on, you will notice problems sooner this way.
 * [ _ ] note problems on the run sheet.  If something needs fixing, there needs to be something on the run sheet or it may not get fixed.
 
 Use the transfer disk when there are breaks and at the of the day.
