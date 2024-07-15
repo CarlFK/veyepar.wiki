@@ -23,3 +23,5 @@ Mostly for the crew, mostly for the crew doing the on site setup.
  * [Veyepar Video Production](https://github.com/CarlFK/veyepar?tab=readme-ov-file) - (Don't bother, too convoluted.) 
  * [[Reviewer]] - Crowd Sourcing the QA.
 
+## Notes for James
+ * [[Important Things]] - Stuff I should tell James and keep forgetting.
