@@ -2,6 +2,7 @@
 * [ _ ] Magic HDMI cable for presenter's laptop to Opsis input 1 (x2 - 2nd one is spare if first breaks/lost/stolen)
 * [ _ ] HDMI cable for Rpi to confidence monitor 
 * [ _ ] power cord (IEC)
+* [ _ ] USB A to B (spare, just in case the internal one becomes possessed.)
 
 2nd box maybe:
 * [ _ ] LED Display (3 of 'em, #6 has it's own display)
