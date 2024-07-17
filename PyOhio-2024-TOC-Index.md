@@ -8,7 +8,7 @@ Mostly for the crew, mostly for the crew doing the on site setup.
 ## Preparation 
  * [[ Recording System Setup ]] - Voctomix, HDMI grabber and the hardware they run on.
  * [[ Veyepar Setup ]] - Veyepar workflow management, permanently lives on a server at PS1.
- * Packing lists:  (What's in the boxes) [[ VideoMixer packing list ]] [[ Opsis Box packing list ]] [[ Camera box packing list ]] [[ Monitor packing list ]]
+ * Packing lists:  (What's in the boxes) [[ VideoMixer packing list ]] [[ Opsis Box packing list ]] [[ Camera box packing list ]] [[ Monitor packing list ]] [[ Extra Stuff ]]
 
 ## Day Before 
  * [[ Venue Setup ]] - Furniture and Tech supplied by the Venue.
