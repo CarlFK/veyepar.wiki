@@ -3,3 +3,7 @@
  * [ _ ] Mic Stand 
  * [ _ ] Bag of video dongles 
  * [ _ ] Tape Gun for packing up
+
+help me out...
+ * [ _ ] grab a jank monitor from your stash 
+ * [ _ ] roll of cat whatever and crimps 
