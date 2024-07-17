@@ -1,9 +1,13 @@
+Dave box:
  * [ _ ] Speaker test station: blue laptop w/ power, broken Opsis /w display (John will swap), usb cable
- * [ _ ] xfer disk - usb spinny goes round and round w/ cable 
- * [ _ ] Mic Stand 
+ * [ _ ] xfer disk - usb spinny goes round and round w/ cable (
  * [ _ ] Bag of video dongles 
+
+Flopping around:
  * [ _ ] Tape Gun for packing up
+ * [ _ ] Extra Oddball LCD in blue box
+ * [ _ ] Mic Stand
 
 help me out...
- * [ _ ] grab a jank monitor from your stash 
+ * [ _ ] grab a jank monitor from your stash (maybe. prolly a good ideaz)
  * [ _ ] roll of cat whatever and crimps 
