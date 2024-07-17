@@ -18,3 +18,11 @@
  * If you need to image an SD card for a pi, you will need to set it's IP, ad the IP wants to find voctomix on.  /etc/network/interfaces `address 10.20.0.41/24`  and /usr/local/bin/videoteam-ingest `host=10.20.0.40`
 
  * all the cnt video mixer boxes have an Opsis pi image on their local disk. they all have micro sd card slots.  
+
+ * Voctomix shows "Stream is blanked: Loop" - default for streaming (don't send camera to the internet, but yes keep saving to disk so fine for us.)  F12 (stream on) makes the blinky go away, so sure, hit it. 
+
+ * Things to do on a pi:
+```
+ssh pi@10.20.0.41
+sudo reboot
+```
