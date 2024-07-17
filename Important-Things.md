@@ -15,7 +15,7 @@
 
  * Roman can do most things.
 
- * If you need to image an SD card for a pi, you will need to set it's IP, ad the IP wants to find voctomix on.  /etc/network/interfaces `address 10.20.0.41/24`  and /usr/local/bin/videoteam-ingest `host=`
+ * If you need to image an SD card for a pi, you will need to set it's IP, ad the IP wants to find voctomix on.  /etc/network/interfaces `address 10.20.0.41/24`  and /usr/local/bin/videoteam-ingest `host=
 10.20.0.40`
 
  * all the cnt video mixer boxes have an Opsis pi image on their local disk. they all have micro sd card slots.  
