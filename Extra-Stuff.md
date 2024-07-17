@@ -2,6 +2,7 @@ Dave box:
  * [ _ ] Speaker test station: blue laptop w/ power, broken Opsis /w display (John will swap), usb cable
  * [ _ ] xfer disk - usb spinny goes round and round w/ cable (
  * [ _ ] Bag of video dongles 
+ * [ _ ] 2x Raspi Pi4 (no sd card!)
 
 Flopping around:
  * [ _ ] Tape Gun for packing up
