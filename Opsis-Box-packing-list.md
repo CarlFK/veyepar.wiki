@@ -5,5 +5,5 @@
 * [ _ ] USB A to B (spare, just in case the internal one becomes possessed.)
 
 2nd box maybe:
-* [ _ ] LED Display (3 of 'em, #6 has it's own display)
+* [ _ ] LED Display (3 of 'em, #6 has it's own display) w/ Power supply
 
