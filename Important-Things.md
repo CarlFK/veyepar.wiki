@@ -3,7 +3,7 @@
 
  * bring cat5+crimps in case 100' isn't enough.
 
- * cnt6 box is being weird.  "new cpu, press f1..."  do that, hit F10, Enter and it seems to be fine.  It has a new battery and keeps the date, I have spent well over an hour googling and stuff.  I did not reinstall Windows as many have suggested. 
+ * cnt6 box is being weird.  "new cpu, press f1..."  do that, hit F10, Enter and it seems to be fine.  It has a new battery and keeps the date, I have spent well over an hour googling and stuff.  I did not reinstall Windows as many have suggested.   I left it alone for a day, it fixed itself.  grumble.
 
  * the xfer disk needs a disk label of "xfer" and a "/Videos/veyepar" dir.
  
