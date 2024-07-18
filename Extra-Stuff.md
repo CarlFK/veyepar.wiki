@@ -4,6 +4,9 @@ Dave box:
  * [ _ ] Bag of video dongles 
  * [ _ ] 2x Raspi Pi4 (no sd card!)
 
+Cardboard box 
+ * [ _ ] 4x crappy headphones (bring your own)
+
 Flopping around:
  * [ _ ] Tape Gun for packing up
  * [ _ ] Extra Oddball LCD in blue box
