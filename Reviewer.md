@@ -51,6 +51,10 @@ The video processing system will give both the presenter and the reviewer the sa
 
 If you are a presenter who needs some level of control over the process of your video being released to the public, then you should ask not to have it released until you personally approve it.  We can accommodate this, and something of this nature does deserve a 2nd person to help out.  In the past the reviewer role has been assigned to a person from the company legal department. 
 
+You can designate others to review your video.  Inform the conference committee of the name and email.
+ They will then get CCed when your video is ready for review.
+
+
 # Recruiting 
 
 Presenters should ask their social network: 
