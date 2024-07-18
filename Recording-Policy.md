@@ -15,7 +15,7 @@ Record all the talk and post online.  Send the presenter and selected reviewer(s
 
 What the Veyepar released data means:
 
-"Yes" means:\nYes: Permission has been given to record your talk and post it online.   The above default process.
+Yes : Permission has been given to record your talk and post it online.   The above default process.
 
 No: You have requested for the video not to be released. This request will be honored.  However the a video may be produced and available for review in case you change your mind.  If you need to be absolutely sure, at the event you can ask to have the camera turned off.
 
