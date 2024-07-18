@@ -19,4 +19,4 @@ Yes : Permission has been given to record your talk and post it online.   The ab
 
 No: You have requested for the video not to be released. This request will be honored.  However the a video may be produced and available for review in case you change your mind.  If you need to be absolutely sure, at the event you can ask to have the camera turned off.
 
-None: Permission to publish a video of this talk is unknown.  This means it may get recorded and processed, but it will not be made public and we will send another email asking for permission.  Please reply to this email stating your preference.
+None: Permission to publish a video of this talk is unknown.  This means it may get recorded and processed, but it will not be made public and we will send another email asking for permission.  Presenters, please notify the conference organizer stating your preference.
