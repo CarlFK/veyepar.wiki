@@ -1,5 +1,6 @@
 ### Recording Desk setup:
 
+ * [ _ ] Verify all equipment boxes have the correct room name.
  * [ _ ] Tripod - next to the Recording Desk so you can reach it when sitting at the desk.  Don't spend more than 5 min trying to figure out the best place for it or you will go mad and run out of time.
 
 About my tripods - they look nice but are a bit fragile: you can mess up the leg latches if you twist the leg when it isn't latched.  So, do this:
