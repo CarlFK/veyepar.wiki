@@ -50,7 +50,7 @@ Implementation details:
  * framework/platform that can accommodate all the features we want (above and beyond)
  * VU meter on the monitor 
  * box can be used with current DebCof setup (different software config): hdmi capture, multiple audio sources, additional camera source.  
- * HDMI EDID - force 1080xyz
+ * HDMI EDID - force 1080p, no HDCP.
  
 web/mobile app UI. 
  * start/end cut button 
