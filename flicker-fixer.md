@@ -13,9 +13,9 @@ Here is my idea:
 So if someone wants a nice Gstreamer or MLT project (or whatever you want to use).. have at it, I'll give it a shot.
 
 ====
-update Aug 11 2024: maybe this, will try soon.
+update Aug 11 2024: this does a pretty good job:
 
-`ffmpeg -i in.mp4 -vf blackframe=0,metadata=select:key=lavfi.blackframe.pblack:value=50:function=less -vsync cfr -c:a copy out.mp4`
+`ffmpeg -i in.mp4 -vf blackframe=0,metadata=select:key=lavfi.blackframe.pblack:value=20:function=less -vsync cfr -c:a copy out.mp4`
 
 https://video.stackexchange.com/questions/23589/replace-black-frames-with-previous-frames
 
