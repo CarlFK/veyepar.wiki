@@ -1,6 +1,6 @@
 When the time comes for a big rewrite... 
 
-Goals: 
+### Goals: 
  * A service random people can use by signing up for an account.
  * Optimize for getting the most videos online.  
  * Make it easy to get something online, even if the quality is poor.
@@ -10,7 +10,7 @@ Implementation:
 
 It is a combination physical box and poofy cloud service.
 
-Box 
+### Box 
  * All in One. only external cables needed is HDMI in/out. everything else remains plugged in.  Maybe battery operated.
  * SBC - pi4? - usb 3, gig Ethernet. analog audio out (for ear buds)   
  * Storage: usb 3 thumb drive or SSD. 
@@ -27,7 +27,7 @@ Box Operation:
  * push button to disable capture. (maybe)
  * If it is connected to the internet, it authenticates with v3par service and waits for instructions. 
 
-Veyepar 
+### Veyepar 
   * convoluted process for creating an account and paring with one or more boxes, acquire youtube tokens.
   * Web page shows summary of content stored on box.
   * user selects some content, hits "create/start job"
