@@ -1,4 +1,4 @@
-When the time comes for a big rewrite... 
+Yet Another Video Processing Workflow Manager - YAVPWM?
 
 ### Goals: 
  * A service random people can use by signing up for an account.
