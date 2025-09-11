@@ -1,3 +1,5 @@
+Mostly working but not very tested Tablet based recording system:  https://github.com/CarlFK/geebee
+
 Yet Another Video Processing Workflow Manager - YAVPWM?
 
 ### Goals: 
