@@ -13,6 +13,7 @@ What is listed here is everything we use for a full multi day multi track confer
 
 
 # What to do First
+(this will break soon. by the time you read this it may be broken.  Migrating Voctomix from v1 to voc2mix.  find me in #debconf-video and I'll try to get something working for you.)
 Today the place to start is here:
 https://debconf-video-team.pages.debian.net/ansible/usb_install/usb_quick_start.html
 It should take about 20-30 minutes to do what that one page describes: make the usb stick, make the machine, see the test patterns.  
