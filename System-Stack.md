@@ -13,10 +13,11 @@ What is listed here is everything we use for a full multi day multi track confer
 
 
 # What to do First
-(this will break soon. by the time you read this it may be broken.  Migrating Voctomix from v1 to voc2mix.  find me in #debconf-video and I'll try to get something working for you.)
-Today the place to start is here:
-https://debconf-video-team.pages.debian.net/ansible/usb_install/usb_quick_start.html
-It should take about 20-30 minutes to do what that one page describes: make the usb stick, make the machine, see the test patterns.  
+
+Today the place to start is one of these 3:
+1. https://github.com/CarlFK/geebee/wiki/Demo-setup-for-Testing - Cutting edge, so new it might hurt.
+1. https://debconf-video-team.pages.debian.net/ansible/usb_install/usb_quick_start.html - So old it doesn't get much attention. 
+1. https://github.com/synaption/docto - Docker way.
 
 After you have test patterns, the next steps depends on your goals.  
 
@@ -65,6 +66,7 @@ Alternatively, use the debconf-video-team installer/preseed, then hook the late_
 This is very flexible, which means it is very fiddly.  Here is my fiddle:
 https://github.com/CarlFK/video-stack-bin-chicken/tree/master/scripts/setup/lc2
 
+Stop here.  The rest of this page is left over from Voctomix ver 1.  V2 is different and no one has documented how to proceed, so at the moment find Carl and I will help you out.
 
 # Test if a device works with Voctomix
 For production you should edit the above Ansible inventory and setup the parameters needed for the equipment you will be using. aka your inventory :p   But that is tricky if it is new and unfamiliar stuff, so here is how to swap out a test source for the real deal.  
