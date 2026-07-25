@@ -15,8 +15,8 @@ What is listed here is everything we use for a full multi day multi track confer
 # What to do First
 
 Today the place to start is one of these 3:
-1. https://github.com/CarlFK/geebee/wiki/Demo-setup-for-Testing - Cutting edge, so new it might hurt.
-1. https://debconf-video-team.pages.debian.net/ansible/usb_install/usb_quick_start.html - So old it doesn't get much attention. 
+1. https://github.com/CarlFK/geebee/wiki/Install - Very new, has issues, but the pace to work.
+1. https://debconf-video-team.pages.debian.net/ansible/usb_install/usb_quick_start.html - good start, may lead to obsolete. 
 1. https://github.com/synaption/docto - Docker way.
 
 After you have test patterns, the next steps depends on your goals.  
