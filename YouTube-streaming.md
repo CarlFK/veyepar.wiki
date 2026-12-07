@@ -33,5 +33,3 @@ Details:
 https://support.google.com/youtube/topic/9257892 
 Note: The encoder is gstreamer tcpclientsrc controlled by Voctomix videoteam-stream.  
 
-Hints and screen shots can be found here:
-https://obsproject.com/forum/resources/streaming-to-youtube-gaming-with-obs-or-obs-studio.232/
