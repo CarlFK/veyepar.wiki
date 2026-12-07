@@ -33,3 +33,4 @@ Details:
 https://support.google.com/youtube/topic/9257892 
 Note: The encoder is gstreamer tcpclientsrc controlled by Voctomix videoteam-stream.  
 
+<img width="296" height="262" alt="image" src="https://github.com/user-attachments/assets/b132c42b-6c51-4404-9417-f74410c6caef" />
